@@ -6,3 +6,10 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 
 - Added repository ignore rules, text normalization, LLM operating rules, raw source folders, and initial wiki index files.
 - No lore sources have been ingested yet.
+
+## [2026-05-29] ingest | UESP Lore:Planemeld
+
+- Ingested `raw/Lore/Planemeld.md` as the first Planemeld-axis source.
+- Treated `raw/Online/Planemeld.md` as a redirect to the Lore source and included it in the processed bundle.
+- Created [[UESP - Lore - Planemeld]], [[The Planemeld]], and initial stubs for core linked entities.
+- Noted that the current synthesis is based on a UESP community-reference page and needs later ESO in-game source verification.

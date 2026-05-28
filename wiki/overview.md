@@ -2,7 +2,7 @@
 
 This encyclopedia is centered on The Elder Scrolls Online lore, with broader Elder Scrolls context added when it helps explain ESO.
 
-No lore sources have been ingested yet. The initial structure is ready for source-driven ingestion.
+The first ingested source is [[UESP - Lore - Planemeld]], which establishes an initial Planemeld-axis map for the encyclopedia.
 
 ## Current Focus
 
@@ -18,3 +18,13 @@ Potential early ingest areas include:
 - Alliance politics and the Three Banners War.
 - A single zone storyline, such as Vvardenfell, Summerset, or Coldharbour.
 - In-game books related to Daedra, the Divines, or major factions.
+
+## Current Lore Axis
+
+- [[The Planemeld]]
+- [[Soulburst]]
+- [[Dark Anchors]]
+- [[Coldharbour]]
+- [[Molag Bal]]
+- [[Mannimarco]]
+- [[The Vestige]]

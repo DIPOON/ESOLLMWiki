@@ -27,6 +27,7 @@ Never invent citations. If a claim is not supported by the ingested sources, mar
 - `raw/sources/`: clipped articles, copied text, notes from official or community sources.
 - `raw/screenshots/`: in-game screenshots and visual references.
 - `raw/assets/`: downloaded local media used by sources.
+- `raw/processed/`: source files that have already been ingested. Preserve the source namespace when moving files here.
 - `wiki/`: maintained encyclopedia.
 - `wiki/source-notes/`: per-source ingest notes.
 - `wiki/index.md`: content-oriented catalog of wiki pages.
@@ -94,6 +95,17 @@ When ingesting a new source:
 6. Add Obsidian links for important entities and concepts.
 7. Update `wiki/index.md`.
 8. Append one entry to `wiki/log.md`.
+9. Move processed raw source files to `raw/processed/`, preserving enough path context to distinguish source namespaces such as `Lore` and `Online`.
+10. Commit the ingest as a single Git commit when the user has asked for source-by-source commits.
+
+When a raw file is only a redirect to another raw source, process it in the same ingest batch as the target source and move both files to `raw/processed/`.
+
+## Commit Workflow
+
+- Prefer one commit per ingested source or tightly related source bundle.
+- Do not stage unrelated raw files just because they are present in the vault.
+- Include updated wiki pages, source notes, index/log changes, and processed-source moves in the same commit.
+- Use clear commit messages, for example `Ingest UESP Planemeld source`.
 
 ## Query Workflow
 
