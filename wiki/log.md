@@ -51,3 +51,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Worm Cult]], [[Vanus Galerion]], [[Mages Guild]], and [[Arkay]] with Mannimarco-specific context.
 - Created initial stubs for [[Necromancy]], [[Psijic Order]], [[Necromancer's Moon]], [[Black Soul Gems]], [[Soul Gems]], [[Artaeum]], [[Sancre Tor]], and [[Shadow of Sancre Tor]].
 - Left `raw/Lore/Mannimarco, King of Worms.md` and `raw/Online/Mannimarco.md` for later dedicated ingests.
+
+## [2026-05-29] ingest | UESP Lore:Coldharbour
+
+- Ingested `raw/Lore/Coldharbour.md`.
+- Expanded [[Coldharbour]] with geography, Planemeld role, security, and notable places.
+- Updated [[Hollow City]] and [[Soul Shriven]] with Coldharbour-specific context.
+- Created initial stubs for [[Azure Plasm]], [[The Wailing Prison]], [[Castle of the Worm]], [[The Endless Stair]], [[The Lightless Oubliette]], [[Village of the Lost]], [[Mortuum Vivicus]], [[Vastarie]], and [[Fighters Guild]].
+- Left `raw/Online/Coldharbour.md` for a later zone/gameplay-focused ingest.

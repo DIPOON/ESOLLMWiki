@@ -14,6 +14,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Dark Anchors]] - UESP community-reference source note for Dark Anchors.
 - [[UESP - Lore - Molag Bal]] - UESP community-reference source note for Molag Bal.
 - [[UESP - Lore - Mannimarco]] - UESP community-reference source note for Mannimarco.
+- [[UESP - Lore - Coldharbour]] - UESP community-reference source note for Coldharbour.
 
 ## People
 
@@ -28,6 +29,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
 - [[Vanus Galerion]] - Powerful mage targeted as a potential power source for the Great Shackle.
+- [[Vastarie]] - Figure tied to black soul gems and Coldharbour.
 
 ## Places
 
@@ -37,7 +39,12 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
+- [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
+- [[The Endless Stair]] - Coldharbour location tied to the Planemeld and Planar Vortex.
+- [[The Lightless Oubliette]] - Coldharbour prison mirroring White-Gold Tower.
+- [[The Wailing Prison]] - Coldharbour prison tied to the Vestige's escape.
+- [[Village of the Lost]] - Pocket realm formed from places pulled from Tamriel.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
 ## Factions
@@ -45,6 +52,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Coldharbour Elite Guard]] - Xivkyn-linked personal guard of Molag Bal.
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
+- [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
 - [[Psijic Order]] - Magical order tied to Mannimarco and Vanus Galerion's early history.
 - [[Worm Cult]] - Necromantic cult connected to Mannimarco and Molag Bal.
@@ -60,6 +68,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Concepts
 
 - [[Amulet of Kings]] - Artifact central to the Soulburst and the final confrontation with Molag Bal.
+- [[Azure Plasm]] - Coldharbour chaotic creatia resembling icy lakes.
 - [[Daedra]] - Oblivion beings able to cross into Nirn through Dark Anchors.
 - [[Daedric Princes]] - Powerful Daedric powers such as Molag Bal and Meridia.
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
@@ -67,6 +76,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
 - [[Mace of Molag Bal]] - Daedric artifact associated with Molag Bal.
+- [[Mortuum Vivicus]] - Relic/weapon tied to Coldharbour, Molag Bal, and Meridia.
 - [[Black Soul Gems]] - Necromantic soul gems tied to Mannimarco and sentient souls.
 - [[Necromancy]] - Magic practice central to Mannimarco and the Worm Cult.
 - [[Necromancer's Moon]] - Broader TES divine form associated with Mannimarco's ascension.
