@@ -40,6 +40,8 @@ UESP `Lore:Mannimarco` ingest는 이 흐름을 확장한다. Mannimarco는 Varen
 
 Mannimarco는 Molag Bal의 lieutenant로 Planemeld에 협력했지만, 동시에 Bal의 지위를 찬탈하고 자신이 신격화되려는 야망을 지닌 것으로 정리된다. UESP `Lore:Amulet of Kings` ingest는 그가 Amulet을 가장 강력한 [[Soul Gems|soul gem]]처럼 보고, Molag Bal의 animus를 가두어 apotheosis를 이루려 했다고 정리한다. ESO main quest 흐름에서는 Sancre Tor에서 패배한 뒤 Molag Bal에게 punishment를 받는 축으로 이어진다.
 
+UESP `Lore:Order of the Black Worm` ingest는 Mannimarco가 early Second Era에 [[Worm Cult|Order of the Black Worm]]을 조직하고 자신을 archnecromancer로 세웠다고 보강한다. 이 Order는 [[Mages Guild]]와 대립했고, Planemeld-era에는 Molag Bal을 도우며 Cyrodiil의 magical institutions에 침투했다.
+
 ## Earlier Life
 
 Mannimarco는 [[Psijic Order]]에서 [[Vanus Galerion]]과 함께 수학한 mage로 정리된다. Necromancy 연구와 실험으로 Psijic Order에서 추방되었고, 이후 [[Worm Cult]]를 조직해 Mages Guild와 대립하는 necromantic movement를 키웠다.
@@ -64,3 +66,4 @@ Mannimarco는 [[Psijic Order]]에서 [[Vanus Galerion]]과 함께 수학한 mage
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Mannimarco]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Order of the Black Worm]]

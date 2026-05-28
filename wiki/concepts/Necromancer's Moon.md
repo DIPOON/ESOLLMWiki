@@ -25,6 +25,9 @@ Necromancer's Moon은 broader TES context에서 [[Mannimarco]]의 ascension 이�
 
 ESO-first 위키에서는 후대 Mannimarco context로만 사용하고, Second Era의 Mannimarco와 동일 상태로 소급하지 않는다.
 
+UESP `Lore:Order of the Black Worm` ingest는 Warp 이후 Order가 Mannimarco를 God of Worms로 믿고, Necromancer's Moon이 [[Black Soul Gems]] conversion과 연결된다는 cult belief/practice를 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Mannimarco]]
+- [[UESP - Lore - Order of the Black Worm]]

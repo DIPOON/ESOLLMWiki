@@ -97,3 +97,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Confirmed UESP redirects `Lore:Worm Cult` to `Lore:Order of the Black Worm`.
 - Updated [[Worm Cult]] sources with the redirect source note.
 - Left `raw/Lore/Order of the Black Worm.md` for the dedicated faction-history ingest.
+
+## [2026-05-29] ingest | UESP Lore:Order of the Black Worm
+
+- Ingested `raw/Lore/Order of the Black Worm.md`.
+- Expanded [[Worm Cult]] with naming, organization, Planemeld-era political cover, Arcane University control, and broader TES afterlife of the cult.
+- Updated [[Mannimarco]], [[Mages Guild]], [[Necromancy]], [[Black Soul Gems]], [[Necromancer's Moon]], [[Vanus Galerion]], [[Clivia Tharn]], [[Abnur Tharn]], [[Soulburst]], [[Three Banners War]], [[Soul Gems]], and [[Molag Bal]].
+- Created initial stub for [[Arcane University]].
+- Kept Imperial Simulacrum, Warp in the West, Sload/Thras, and later Iliac Bay details as broader context to be expanded by dedicated sources.

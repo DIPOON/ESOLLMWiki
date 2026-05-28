@@ -42,7 +42,7 @@ Soulburst 이후 Nirn은 Oblivion의 세력에 더 취약해졌고, [[Molag Bal]
 
 ## Political Aftermath
 
-UESP source는 Imperial City의 Mages Guild가 폭발의 책임을 뒤집어쓰고 도시에서 추방되었다고 정리한다. Arcane University의 통제권은 Fellowship of Anchorites라는 이름으로 위장한 [[Worm Cult]] 쪽으로 넘어갔다고 한다.
+UESP source는 Imperial City의 Mages Guild가 폭발의 책임을 뒤집어쓰고 도시에서 추방되었다고 정리한다. [[Arcane University]]의 통제권은 Fellowship of Anchorites라는 이름으로 위장한 [[Worm Cult]] 쪽으로 넘어갔다고 한다.
 
 ## Interpretive Issues
 
@@ -54,3 +54,4 @@ UESP source는 Imperial City의 Mages Guild가 폭발의 책임을 뒤집어쓰�
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Order of the Black Worm]]

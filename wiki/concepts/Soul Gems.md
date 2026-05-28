@@ -26,8 +26,11 @@ Soul Gems는 souls를 저장하거나 포획하는 데 연결되는 magical obje
 
 UESP `Lore:Amulet of Kings` ingest는 [[Amulet of Kings]] 중앙의 [[Chim-el Adabal]]을 Ayleid origin의 거대한 soul gem으로 설명한다. Mannimarco는 Amulet을 extremely powerful soul gem으로 취급하며, god의 animus를 imprison하고 apotheosis를 시도할 수 있는 artifact로 보았다고 정리된다.
 
+UESP `Lore:Order of the Black Worm` ingest는 [[Worm Cult]]가 soul trapping의 확산에 관여했고, 후대 [[Necromancer's Moon]]과 [[Black Soul Gems]] conversion practice가 cult belief와 연결된다고 정리한다.
+
 ## Sources
 
 - [[UESP - Lore - Mannimarco]]
 - [[UESP - Lore - Molag Bal]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Order of the Black Worm]]

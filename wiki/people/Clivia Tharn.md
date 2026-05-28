@@ -11,6 +11,7 @@ related:
   - [[Mannimarco]]
   - [[Soulburst]]
   - [[Five Companions]]
+  - [[Worm Cult]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -22,6 +23,9 @@ last_updated: 2026-05-29
 
 Clivia Tharn은 [[Abnur Tharn]]의 딸이다. UESP `Lore:Five Companions` ingest에서는 [[Soulburst]] 이후 Abnur가 [[Mannimarco]]에게 충성을 맹세하고 Clivia를 Empress Regent로 세운 것으로 정리된다.
 
+UESP `Lore:Order of the Black Worm` ingest는 Clivia가 Mannimarco의 영향 아래 들어간 뒤 [[Worm Cult]]가 Cyrodiil에서 자유롭게 활동할 수 있었다고 정리한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
+- [[UESP - Lore - Order of the Black Worm]]

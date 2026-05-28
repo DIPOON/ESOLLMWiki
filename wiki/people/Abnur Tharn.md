@@ -14,6 +14,7 @@ related:
   - [[The Planemeld]]
   - [[Amulet of Kings]]
   - [[God of Schemes]]
+  - [[Worm Cult]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -27,7 +28,10 @@ Abnur Tharn은 [[Five Companions]]의 일원이며 [[Elder Council]] Chancellor�
 
 UESP `Lore:Amulet of Kings` ingest는 Abnur가 2E 582에 [[The Vestige]], [[Sai Sahan]], [[Lyris Titanborn]]과 함께 Amulet을 회수했고, 이후 Amulet ritual로 Vestige에게 [[Akatosh]]의 힘을 부여했다고 정리한다. [[God of Schemes]] 이후에는 Amulet을 가지고 Cyrodiil로 떠났지만, 힘이 소진되고 lineage가 맞지 않아 사용할 수 없었다고 기록된다.
 
+UESP `Lore:Order of the Black Worm` ingest는 Abnur를 [[Worm Cult]]의 leaders 중 하나로 언급한다. 현재 위키는 이 claim을 UESP community-reference 기반으로만 기록하며, Abnur의 exact role은 전용 source ingest 전까지 확정하지 않는다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Order of the Black Worm]]

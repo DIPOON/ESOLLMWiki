@@ -27,7 +27,10 @@ Vanus Galerion은 [[Mages Guild]]와 [[The Planemeld]] 저지 서사에 연결�
 
 UESP `Lore:Mannimarco` ingest는 Vanus를 [[Mannimarco]]의 Psijic Order 시절 동료이자 장기적 rival로 보강한다. 두 인물의 necromancy 논쟁은 Mannimarco의 추방, Vanus의 Mages Guild 설립, 그리고 Mages Guild와 Worm Cult의 대립으로 이어지는 핵심 배경이다.
 
+UESP `Lore:Order of the Black Worm` ingest는 Mannimarco가 Vanus의 [[Mages Guild]]가 형성되던 early Second Era에 그 그림자 속에서 Order를 조직했고, Vanus가 cult cells를 root out하려 했다고 정리한다.
+
 ## Sources
 
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Mannimarco]]
+- [[UESP - Lore - Order of the Black Worm]]

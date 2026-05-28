@@ -46,6 +46,8 @@ UESP `Lore:Amulet of Kings` ingest는 Mannimarco가 [[Amulet of Kings]]로 Molag
 
 UESP `Lore:Dragonfires` ingest는 Molag Bal이 Dragonfires가 다시 켜지는 것을 막기 위해 [[Malivus]]를 보내 [[Sublime Brazier]]를 파괴하려 했다고 덧붙인다.
 
+UESP `Lore:Order of the Black Worm` ingest는 [[Worm Cult]]가 Alliance War 무렵 Mannimarco의 plots와 Molag Bal의 Planemeld를 도운 것으로 정리한다.
+
 UESP `Lore:Molag Bal`은 Molag Bal이 soul gems, mortal souls, necromancy, torture, enslavement에 집착하는 존재로 정리한다. 그는 mortals와 Daedra 모두에게 절대 복종을 요구하며, 실패나 약함을 처벌하는 Coldharbour의 군사적/관료적 질서를 유지한다.
 
 ## Coldharbour
@@ -75,3 +77,4 @@ Molag Bal과 연결된 artifacts에는 [[Mace of Molag Bal]], Mortuum Vivicus, H
 - [[UESP - Lore - Molag Bal]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Dragonfires]]
+- [[UESP - Lore - Order of the Black Worm]]

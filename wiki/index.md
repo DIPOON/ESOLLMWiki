@@ -19,6 +19,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Coldharbour]] - UESP community-reference source note for Coldharbour.
 - [[UESP - Lore - Five Companions]] - UESP community-reference source note for the Five Companions.
 - [[UESP - Lore - Worm Cult]] - UESP community-reference redirect source note for Worm Cult.
+- [[UESP - Lore - Order of the Black Worm]] - UESP community-reference source note for the Worm Cult's canonical UESP lore page.
 
 ## People
 
@@ -53,6 +54,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
 - [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
+- [[Arcane University]] - Imperial City institution displaced by the Worm Cult after the Soulburst.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
@@ -74,7 +76,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
 - [[Psijic Order]] - Magical order tied to Mannimarco and Vanus Galerion's early history.
-- [[Worm Cult]] - Necromantic cult connected to Mannimarco and Molag Bal.
+- [[Worm Cult]] - Necromantic Order of the Black Worm connected to Mannimarco, Molag Bal, and the Planemeld.
 
 ## Events
 
