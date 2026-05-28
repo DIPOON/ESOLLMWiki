@@ -113,3 +113,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Five Companions]], [[Soulburst]], [[The Planemeld]], [[The Vestige]], [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]], [[Clivia Tharn]], [[Mannimarco]], [[The Wailing Prison]], [[Castle of the Worm]], and [[God of Schemes]].
 - Created initial stubs for [[Leovic]], [[Longhouse Emperors]], [[Chorrol]], [[Kvatch]], [[Colovian Revolt]], [[Cult of the Ancestor Moth]], [[Elder Scrolls]], [[The Harborage]], [[Halls of Torment]], [[Foundry of Woe]], [[Valley of Blades]], and [[Aetherius]].
 - Preserved uncertainty around Varen's final sacrifice/death because ESO main quest choice affects the outcome.
+
+## [2026-05-29] ingest | UESP Lore:Lyris Titanborn
+
+- Ingested `raw/Lore/Lyris Titanborn.md`.
+- Expanded [[Lyris Titanborn]] from stub to partial person page, covering origin, Varen bodyguard role, Coldharbour imprisonment, Prophet rescue, Sai relationship, sacrifice ambiguity, and later Skyrim context.
+- Updated [[Five Companions]], [[Varen Aquilarios]], [[The Vestige]], [[Sai Sahan]], [[Soul Shriven]], [[Coldharbour]], [[God of Schemes]], and [[Foundry of Woe]].
+- Created initial stubs for [[Nord]], [[Giants]], [[Imperial Legion]], [[Skyrim]], [[Sovngarde]], and [[Jorunn]].
+- Preserved uncertainty around Lyris's possible sacrifice because ESO main quest choice affects the outcome.

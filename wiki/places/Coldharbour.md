@@ -36,6 +36,8 @@ UESP `Lore:Molag Bal` ingest는 Coldharbour를 Molag Bal의 schemes를 위한 pr
 
 UESP `Lore:Coldharbour` ingest는 Coldharbour 자체를 더 명확히 정리한다. Coldharbour는 [[Nirn]]을 apocalyptic하게 모방하고, 때로는 mortal realm의 일부를 훔쳐 구성된 [[Oblivion]] plane이다. Molag Bal과 거래한 mortals, 죽은 vampires의 souls, Daedra, Soul Shriven이 이 realm과 연결된다.
 
+UESP `Lore:Lyris Titanborn` ingest는 Lyris가 Soulburst 이후 Coldharbour에 imprisoned되었고, Soul Shriven uprising과 Prophet rescue에 관여했다고 보강한다.
+
 ## Geography
 
 Source는 Coldharbour를 lifeless, cold, desolate realm으로 묘사한다. Realm은 floating islands, blackened ruins, persistent purple clouds, icy [[Azure Plasm]] lakes 등으로 구성되며, Shrouded Plain, Black Garrison, Fist of Stone 같은 region으로 나뉜다.
@@ -56,6 +58,7 @@ Coldharbour는 [[The Planemeld]]의 결합 대상이자 침공 무대이다. [[D
 - [[The Endless Stair]]: Planemeld의 중심부와 연결되는 장소.
 - [[Heart's Grief]]: Molag Bal의 palace/stronghold.
 - [[Hollow City]]: Meridia의 sanctuary.
+- [[Foundry of Woe]]: Lyris가 다시 갇혀 weapons를 만들도록 강요받은 location.
 
 ## Sources
 
@@ -63,3 +66,4 @@ Coldharbour는 [[The Planemeld]]의 결합 대상이자 침공 무대이다. [[D
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Molag Bal]]
 - [[UESP - Lore - Coldharbour]]
+- [[UESP - Lore - Lyris Titanborn]]

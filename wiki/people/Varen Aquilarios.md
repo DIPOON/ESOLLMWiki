@@ -72,3 +72,4 @@ Source는 Varen이 실제 sacrifice로 선택되지 않더라도 Planemeld 이�
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Varen Aquilarios]]
+- [[UESP - Lore - Lyris Titanborn]]

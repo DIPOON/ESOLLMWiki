@@ -36,9 +36,12 @@ UESP `Lore:Dragonfires` ingest는 Vestige가 [[Sublime Brazier]]를 파괴하려
 
 UESP `Lore:Varen Aquilarios` ingest는 Vestige가 [[The Wailing Prison]]에서 Varen/The Prophet을 구출하고, 이후 [[The Harborage]]에서 그의 guidance를 받으며 Five Companions를 재결집하는 흐름을 보강한다.
 
+UESP `Lore:Lyris Titanborn` ingest는 Vestige가 Coldharbour에서 Lyris와 함께 Prophet을 구출했고, Lyris가 대신 갇힌 뒤 다시 그녀를 rescue하는 main quest 흐름을 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Dragonfires]]
 - [[UESP - Lore - Varen Aquilarios]]
+- [[UESP - Lore - Lyris Titanborn]]

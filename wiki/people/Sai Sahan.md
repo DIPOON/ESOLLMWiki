@@ -27,8 +27,11 @@ UESP `Lore:Amulet of Kings` ingest는 2E 582에 Sai가 [[The Vestige]], [[Abnur 
 
 UESP `Lore:Varen Aquilarios` ingest는 Sai가 [[Halls of Torment]]에서 Amulet의 위치를 밝히도록 고문받았고, Amulet ward를 해제할 key가 [[Valley of Blades]]와 연결된다고 보강한다.
 
+UESP `Lore:Lyris Titanborn` ingest는 Sai와 Lyris 사이에 romantic feelings가 있었고, Sai가 Lyris를 "Snow Lily"라고 불렀다고 정리한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Varen Aquilarios]]
+- [[UESP - Lore - Lyris Titanborn]]

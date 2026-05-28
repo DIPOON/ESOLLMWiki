@@ -21,6 +21,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Worm Cult]] - UESP community-reference redirect source note for Worm Cult.
 - [[UESP - Lore - Order of the Black Worm]] - UESP community-reference source note for the Worm Cult's canonical UESP lore page.
 - [[UESP - Lore - Varen Aquilarios]] - UESP community-reference source note for Varen Aquilarios.
+- [[UESP - Lore - Lyris Titanborn]] - UESP community-reference source note for Lyris Titanborn.
 
 ## People
 
@@ -31,9 +32,10 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Boethiah]] - Daedric Prince whose traditions often oppose Molag Bal.
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Drake of Blades]] - ESO figure tied to defense of the Sublime Brazier and Dragonfire Cathedral.
+- [[Jorunn]] - Skyrim king connected to Lyris Titanborn's later ESO activity.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
 - [[Leovic]] - Longhouse Emperor whose decree and death frame Varen Aquilarios's rebellion.
-- [[Lyris Titanborn]] - Five Companions member and Varen Aquilarios's personal bodyguard.
+- [[Lyris Titanborn]] - Giant-blooded Nord, Five Companions member, and Varen's bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Martin Septim]] - Third Era figure tied to the final fate of the Amulet of Kings.
 - [[Mehrunes Dagon]] - Daedric Prince defeated in the broader TES Amulet of Kings context.
@@ -65,6 +67,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
 - [[Foundry of Woe]] - Coldharbour location tied to Lyris Titanborn's imprisonment.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
+- [[Skyrim]] - Nordic province tied to Lyris Titanborn's origin and later activity.
 - [[Tamriel]] - Main continental setting affected by the Soulburst and Planemeld.
 - [[Temple of the One]] - Imperial City ritual site tied to the Amulet of Kings and Dragonfires.
 - [[The Harborage]] - Sanctuary where Varen Aquilarios guides the Vestige.
@@ -83,6 +86,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
 - [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
+- [[Imperial Legion]] - Cyrodiilic military institution tied to Lyris Titanborn and Varen's rebellion.
 - [[Longhouse Emperors]] - Reachman dynasty tied to Leovic and Varen's rebellion.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
 - [[Psijic Order]] - Magical order tied to Mannimarco and Vanus Galerion's early history.
@@ -112,6 +116,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[Elder Scrolls]] - Prophetic artifacts tied to Varen Aquilarios's Prophet identity.
+- [[Giants]] - Giant ancestry context for Lyris Titanborn.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
 - [[Interregnum]] - Second Era political context for the Five Companions and the Planemeld.
 - [[Liminal Barriers]] - Boundary between Mundus and Oblivion renewed through Dragonfires.
@@ -122,12 +127,14 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Necromancy]] - Magic practice central to Mannimarco and the Worm Cult.
 - [[Necromancer's Moon]] - Broader TES divine form associated with Mannimarco's ascension.
 - [[Nirn]] - Mortal world targeted by the Planemeld.
+- [[Nord]] - People/race context for Lyris Titanborn and Skyrim.
 - [[Oblivion]] - Cosmic realm whose boundary with Nirn is weakened by the Soulburst.
 - [[Planar Vortex]] - Inter-planar convergence space tied to the Planemeld's completion.
 - [[Red Diamond Guardians]] - Mysterious figures reported in Imperial City after the Soulburst.
 - [[Shattered Void]] - Distorted space formed when objects are pulled by a Dark Anchor.
 - [[Soul Gems]] - Magical objects tied to soul trapping and Molag Bal's soul collection.
 - [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
+- [[Sovngarde]] - Nord afterlife context tied to Lyris Titanborn's possible sacrifice.
 - [[Sublime Brazier]] - Sacred cauldron tied to lighting the Dragonfires.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
 - [[Towers]] - Broader TES cosmology concept connected to White-Gold Tower and the Amulet.

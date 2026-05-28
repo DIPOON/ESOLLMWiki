@@ -29,6 +29,8 @@ UESP `Lore:Amulet of Kings` ingest는 [[Abnur Tharn]]이 Amulet ritual로 Vestig
 
 UESP `Lore:Varen Aquilarios` ingest는 이 ritual에 willing mortal sacrifice가 필요하며, Varen, Sai, Lyris 중 한 명이 sacrifice 후보가 된다고 보강한다.
 
+UESP `Lore:Lyris Titanborn` ingest는 Lyris가 sacrifice를 자원했지만, 실제 선택 여부는 unknown으로 남긴다.
+
 이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
 
 ## Sources
@@ -37,3 +39,4 @@ UESP `Lore:Varen Aquilarios` ingest는 이 ritual에 willing mortal sacrifice가
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Varen Aquilarios]]
+- [[UESP - Lore - Lyris Titanborn]]
