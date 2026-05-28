@@ -10,22 +10,28 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Source Notes
 
 - [[UESP - Lore - Planemeld]] - UESP community-reference source note for the Planemeld.
+- [[UESP - Lore - Soulburst]] - UESP community-reference source note for the Soulburst.
 
 ## People
 
+- [[Akatosh]] - Divine figure linked to Dragonfires, dragon blood, and the Amulet of Kings ritual.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Mannimarco]] - Necromancer whose corrupted ritual enables the Soulburst.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
+- [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
 
 ## Places
 
 - [[Coldharbour]] - Molag Bal's realm and the target realm of the Planemeld.
+- [[Imperial City]] - Center of the Soulburst and key Planemeld location.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
 ## Factions
 
+- [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
+- [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
 - [[Worm Cult]] - Necromantic cult connected to Mannimarco and Molag Bal.
 
 ## Events
@@ -38,7 +44,11 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 
 - [[Amulet of Kings]] - Artifact central to the Soulburst and the final confrontation with Molag Bal.
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
+- [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
+- [[Nirn]] - Mortal world targeted by the Planemeld.
+- [[Oblivion]] - Cosmic realm whose boundary with Nirn is weakened by the Soulburst.
 - [[Planar Vortex]] - Inter-planar convergence space tied to the Planemeld's completion.
+- [[Red Diamond Guardians]] - Mysterious figures reported in Imperial City after the Soulburst.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
 
 ## Texts

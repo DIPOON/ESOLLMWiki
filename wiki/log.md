@@ -13,3 +13,10 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Treated `raw/Online/Planemeld.md` as a redirect to the Lore source and included it in the processed bundle.
 - Created [[UESP - Lore - Planemeld]], [[The Planemeld]], and initial stubs for core linked entities.
 - Noted that the current synthesis is based on a UESP community-reference page and needs later ESO in-game source verification.
+
+## [2026-05-29] ingest | UESP Lore:Soulburst
+
+- Ingested `raw/Lore/Soulburst.md`.
+- Expanded [[Soulburst]] from stub to partial event page.
+- Updated [[The Planemeld]] and [[Mannimarco]] with Soulburst-specific details.
+- Created initial stubs for [[Varen Aquilarios]], [[Akatosh]], [[Dragonfires]], [[Nirn]], [[Oblivion]], [[Imperial City]], [[Mages Guild]], [[Elder Council]], and [[Red Diamond Guardians]].

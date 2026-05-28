@@ -53,7 +53,7 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 
 - 2E 576: Varen Aquilarios가 Leovic에 맞서 반란을 일으킨다.
 - 2E 577: Five Companions가 결성되어 Amulet of Kings를 찾는 원정에 나선다.
-- 2E 579: Temple of the One의 의식이 Soulburst로 변질된다.
+- 2E 578 또는 2E 579: Temple of the One의 의식이 Soulburst로 변질된다.
 - 2E 578-2E 582 사이: Planemeld가 시작된 것으로 정리되지만 source 사이에 시점 모순이 있다.
 - ESO main quest 시기: The Vestige와 동맹 세력들이 Coldharbour를 반격하고 Planar Vortex를 파괴한다.
 - 이후 Imperial City / White-Gold Tower 사건: Molag Kena가 Planemeld Obverse를 시도하지만 저지된다.
@@ -72,7 +72,7 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 
 ## Interpretive Issues
 
-- 시작 시점은 source 사이에 충돌이 있다. 현재는 `2E 578-2E 582 사이`로만 기록한다.
+- 시작 시점은 source 사이에 충돌이 있다. Soulburst 자체도 `2E 578` 또는 `2E 579`로 제시되므로, 현재는 Planemeld 시작을 `2E 578-2E 582 사이`로만 기록한다.
 - UESP가 정리한 일부 사건은 ESO 퀘스트 선택지나 플레이어 행동을 하나의 연속 서사처럼 종합한 것이다. 세부 선택 결과는 개별 퀘스트 source를 확인해야 한다.
 - UESP 문서의 `The Planemeld Reverse` 항목은 cleanup 상태였으므로 이 문서에는 아직 반영하지 않았다.
 - 이 문서는 community-reference 기반의 초기 synthesis다. 인게임 원문 source가 ingest되면 문장 강도와 세부 설명을 조정해야 한다.
@@ -80,3 +80,4 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
+- [[UESP - Lore - Soulburst]]

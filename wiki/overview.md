@@ -28,3 +28,7 @@ Potential early ingest areas include:
 - [[Molag Bal]]
 - [[Mannimarco]]
 - [[The Vestige]]
+
+## Source Queue Policy
+
+The raw UESP archive is intended to be ingested source by source. After each source or redirect bundle is processed, move it to `raw/processed/uesp/` and commit that ingest before continuing.
