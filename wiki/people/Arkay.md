@@ -1,0 +1,26 @@
+---
+type: person
+name: Arkay
+aliases:
+  - 아케이
+era:
+appears_in:
+  - The Elder Scrolls Online
+related:
+  - [[Molag Bal]]
+  - [[Vampires]]
+  - [[Lamae Bal]]
+status: stub
+source_priority: eso-first
+last_updated: 2026-05-29
+---
+
+# Arkay
+
+## Summary
+
+Arkay는 life, death, burial, souls의 질서와 연결되는 divine figure이다. UESP `Lore:Molag Bal` ingest에서는 necromancy와 undeath를 즐기는 [[Molag Bal]]과 대비되는 적대적 divine force로 언급된다.
+
+## Sources
+
+- [[UESP - Lore - Molag Bal]]

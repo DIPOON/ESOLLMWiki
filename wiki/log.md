@@ -35,3 +35,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Added missing stubs for [[God of Schemes]], [[Molag Kena]], and [[Oblivion Crisis]].
 - Added [[UESP - Lore - Dark Anchors]] to the source-note index.
 - Confirmed the processed queue contains the first three source bundles and that community-reference caveats are present.
+
+## [2026-05-29] ingest | UESP Lore:Molag Bal
+
+- Ingested `raw/Lore/Molag Bal.md`.
+- Expanded [[Molag Bal]] from stub to partial person page.
+- Updated [[Coldharbour]], [[Meridia]], and [[Daedra]] with Molag Bal-specific context.
+- Created initial stubs for [[Daedric Princes]], [[Vampires]], [[Lamae Bal]], [[House of Troubles]], [[Xivkyn]], [[Coldharbour Elite Guard]], [[Heart's Grief]], [[Mace of Molag Bal]], [[Arkay]], and [[Boethiah]].
+- Left `raw/Online/Molag Bal.md` for a later quest-event/gameplay-focused ingest.
