@@ -1,0 +1,38 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# Local agent/tool state
+.codex/
+.agents/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Generated outputs
+exports/
+dist/
+build/
+tmp/
+temp/
+
+# Dependencies / tool caches
+node_modules/
+.cache/
+
+# Obsidian starter note
+환영합니다!.md
