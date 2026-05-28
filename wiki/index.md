@@ -10,6 +10,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Source Notes
 
 - [[UESP - Lore - Planemeld]] - UESP community-reference source note for the Planemeld.
+- [[UESP - Lore - Amulet of Kings]] - UESP community-reference source note for the Amulet of Kings.
 - [[UESP - Lore - Soulburst]] - UESP community-reference source note for the Soulburst.
 - [[UESP - Lore - Dark Anchors]] - UESP community-reference source note for Dark Anchors.
 - [[UESP - Lore - Molag Bal]] - UESP community-reference source note for Molag Bal.
@@ -21,17 +22,21 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 
 - [[Abnur Tharn]] - Five Companions member, Elder Council Chancellor, and Imperial Battlemage.
 - [[Akatosh]] - Divine figure linked to Dragonfires, dragon blood, and the Amulet of Kings ritual.
+- [[Alessia]] - First Era figure tied to Akatosh's covenant, Dragonfires, and the Amulet of Kings.
 - [[Arkay]] - Divine figure opposed to Molag Bal's necromancy and misuse of souls.
 - [[Boethiah]] - Daedric Prince whose traditions often oppose Molag Bal.
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
 - [[Lyris Titanborn]] - Five Companions member and Varen Aquilarios's personal bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
+- [[Martin Septim]] - Third Era figure tied to the final fate of the Amulet of Kings.
+- [[Mehrunes Dagon]] - Daedric Prince defeated in the broader TES Amulet of Kings context.
 - [[Mannimarco]] - Necromancer whose corrupted ritual enables the Soulburst.
 - [[Molag Kena]] - Xivkyn figure tied to White-Gold Tower and the Planemeld Obverse.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
 - [[Sai Sahan]] - Five Companions member who hides the Amulet of Kings at Sancre Tor.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
+- [[Tiber Septim]] - Later Second Era figure tied to the post-Interregnum recovery of the Amulet.
 - [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
 - [[Vanus Galerion]] - Powerful mage targeted as a potential power source for the Great Shackle.
 - [[Vastarie]] - Figure tied to black soul gems and Coldharbour.
@@ -47,6 +52,8 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
+- [[Tamriel]] - Main continental setting affected by the Soulburst and Planemeld.
+- [[Temple of the One]] - Imperial City ritual site tied to the Amulet of Kings and Dragonfires.
 - [[The Endless Stair]] - Coldharbour location tied to the Planemeld and Planar Vortex.
 - [[The Lightless Oubliette]] - Coldharbour prison mirroring White-Gold Tower.
 - [[The Wailing Prison]] - Coldharbour prison tied to the Vestige's escape.
@@ -74,8 +81,11 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 
 ## Concepts
 
-- [[Amulet of Kings]] - Artifact central to the Soulburst and the final confrontation with Molag Bal.
+- [[Aedra]] - Divine category tied to Akatosh and the Amulet of Kings.
+- [[Amulet of Kings]] - Artifact central to Dragonfires, the Soulburst, and the final confrontation with Molag Bal.
+- [[Aurbis]] - Broad cosmological frame in which the Soulburst unmoors Nirn.
 - [[Azure Plasm]] - Coldharbour chaotic creatia resembling icy lakes.
+- [[Chim-el Adabal]] - Red Diamond soul gem set at the center of the Amulet of Kings.
 - [[Daedra]] - Oblivion beings able to cross into Nirn through Dark Anchors.
 - [[Daedric Princes]] - Powerful Daedric powers such as Molag Bal and Meridia.
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
@@ -84,6 +94,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
 - [[Interregnum]] - Second Era political context for the Five Companions and the Planemeld.
+- [[Liminal Barriers]] - Boundary between Mundus and Oblivion renewed through Dragonfires.
 - [[Mace of Molag Bal]] - Daedric artifact associated with Molag Bal.
 - [[Mundus]] - Mortal plane context in which the Soulburst leaves Nirn unstable.
 - [[Mortuum Vivicus]] - Relic/weapon tied to Coldharbour, Molag Bal, and Meridia.
@@ -98,6 +109,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Soul Gems]] - Magical objects tied to soul trapping and Molag Bal's soul collection.
 - [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
+- [[Towers]] - Broader TES cosmology concept connected to White-Gold Tower and the Amulet.
 - [[Tyranite Calx]] - Interstitial alloy used in Dark Anchor construction.
 - [[Vampires]] - Undead beings whose origin lore is tied to Molag Bal.
 - [[Xivkyn]] - Daedric race exclusively loyal to Molag Bal.

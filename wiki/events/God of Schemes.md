@@ -13,6 +13,7 @@ related:
   - [[The Vestige]]
   - [[Amulet of Kings]]
   - [[Five Companions]]
+  - [[Akatosh]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -24,9 +25,12 @@ last_updated: 2026-05-29
 
 God of Schemes는 ESO main quest의 결말부에 해당하는 사건/quest로, [[The Vestige]]가 [[Amulet of Kings]]와 [[Five Companions]]의 희생을 통해 [[Molag Bal]]을 격퇴하는 맥락에서 현재 위키에 연결되어 있다.
 
+UESP `Lore:Amulet of Kings` ingest는 [[Abnur Tharn]]이 Amulet ritual로 Vestige에게 [[Akatosh]]의 힘을 부여했고, 이 힘으로 Vestige가 Molag Bal을 물리치고 자신의 soul을 되찾았다고 정리한다.
+
 이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
 
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Dark Anchors]]
+- [[UESP - Lore - Amulet of Kings]]

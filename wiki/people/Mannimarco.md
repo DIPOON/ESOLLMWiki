@@ -38,7 +38,7 @@ UESP `Lore:Soulburst` ingest에 따르면 Mannimarco는 [[Varen Aquilarios]]에�
 
 UESP `Lore:Mannimarco` ingest는 이 흐름을 확장한다. Mannimarco는 Varen의 chief advisor이자 [[Five Companions]]의 일원으로서 Amulet of Kings를 찾는 원정에 참여했고, ritual을 조작해 Soulburst를 일으켰다. 이 사건은 [[Molag Bal]]이 Planemeld를 시작할 조건을 만들었다.
 
-Mannimarco는 Molag Bal의 lieutenant로 Planemeld에 협력했지만, 동시에 Bal의 지위를 찬탈하고 자신이 신격화되려는 야망을 지닌 것으로 정리된다. ESO main quest 흐름에서는 Sancre Tor에서 패배한 뒤 Molag Bal에게 punishment를 받는 축으로 이어진다.
+Mannimarco는 Molag Bal의 lieutenant로 Planemeld에 협력했지만, 동시에 Bal의 지위를 찬탈하고 자신이 신격화되려는 야망을 지닌 것으로 정리된다. UESP `Lore:Amulet of Kings` ingest는 그가 Amulet을 가장 강력한 [[Soul Gems|soul gem]]처럼 보고, Molag Bal의 animus를 가두어 apotheosis를 이루려 했다고 정리한다. ESO main quest 흐름에서는 Sancre Tor에서 패배한 뒤 Molag Bal에게 punishment를 받는 축으로 이어진다.
 
 ## Earlier Life
 
@@ -63,3 +63,4 @@ Mannimarco는 [[Psijic Order]]에서 [[Vanus Galerion]]과 함께 수학한 mage
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Mannimarco]]
+- [[UESP - Lore - Amulet of Kings]]

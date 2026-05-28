@@ -25,6 +25,8 @@ related:
   - [[Xivkyn]]
   - [[Heart's Grief]]
   - [[Mace of Molag Bal]]
+  - [[Amulet of Kings]]
+  - [[God of Schemes]]
 status: partial
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -39,6 +41,8 @@ Molag Bal은 [[Coldharbour]]의 [[Daedric Princes|Daedric Prince]]이며, domina
 ## ESO Context
 
 Molag Bal의 ESO 서사는 [[The Planemeld]]와 분리하기 어렵다. 그는 [[Soulburst]] 이후 약화된 세계 사이의 barrier를 이용해 Nirn을 Coldharbour로 끌어들이려 했고, [[Mannimarco]]와 [[Worm Cult]]의 활동은 이 계획의 mortal-side 기반을 제공했다.
+
+UESP `Lore:Amulet of Kings` ingest는 Mannimarco가 [[Amulet of Kings]]로 Molag Bal의 animus를 imprison하고 자신이 Daedric Prince가 되려 했으며, 이후 [[God of Schemes]]에서 [[The Vestige]]가 Amulet ritual로 받은 Akatosh의 힘을 통해 Molag Bal을 격퇴했다고 정리한다.
 
 UESP `Lore:Molag Bal`은 Molag Bal이 soul gems, mortal souls, necromancy, torture, enslavement에 집착하는 존재로 정리한다. 그는 mortals와 Daedra 모두에게 절대 복종을 요구하며, 실패나 약함을 처벌하는 Coldharbour의 군사적/관료적 질서를 유지한다.
 
@@ -67,3 +71,4 @@ Molag Bal과 연결된 artifacts에는 [[Mace of Molag Bal]], Mortuum Vivicus, H
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Molag Bal]]
+- [[UESP - Lore - Amulet of Kings]]

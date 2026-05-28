@@ -74,3 +74,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Checked source-note pages against [[index]] entries; no missing source-note index entries found.
 - Checked processed source paths in source-note frontmatter; no missing processed files found.
 - Checked encyclopedia pages outside `wiki/source-notes/` for `## Sources` sections; no missing sections found.
+
+## [2026-05-29] ingest | UESP Lore:Amulet of Kings
+
+- Ingested `raw/Lore/Amulet of Kings.md`.
+- Expanded [[Amulet of Kings]] from stub to partial concept page, emphasizing ESO Second Era usage while separating broader TES context.
+- Updated [[Dragonfires]], [[Dragonborn]], [[White-Gold Tower]], [[Soul Gems]], [[Soulburst]], [[Red Diamond Guardians]], [[God of Schemes]], [[The Vestige]], [[Akatosh]], [[Abnur Tharn]], [[Sai Sahan]], [[Lyris Titanborn]], [[Mannimarco]], and [[Molag Bal]].
+- Created initial stubs for [[Chim-el Adabal]], [[Liminal Barriers]], [[Temple of the One]], [[Towers]], [[Aedra]], [[Alessia]], [[Aurbis]], [[Martin Septim]], [[Mehrunes Dagon]], [[Tiber Septim]], and [[Tamriel]].
+- Left `raw/Online/Amulet of Kings.md` for a later game-specific ingest.

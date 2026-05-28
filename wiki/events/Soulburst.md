@@ -16,6 +16,9 @@ related:
   - [[Nirn]]
   - [[Oblivion]]
   - [[Imperial City]]
+  - [[Mundus]]
+  - [[Aurbis]]
+  - [[Liminal Barriers]]
 status: partial
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -35,7 +38,7 @@ UESP 정리에 따르면 Mannimarco는 ritual을 준비하는 동안 glyph와 in
 
 폭발은 [[Imperial City]]를 중심으로 발생했으며 Varen Aquilarios는 그 속에서 사라졌다. 후폭풍은 Tamriel 전역에 영향을 미쳐 mages의 죽음 또는 광기, Red Mountain의 진동, Skyrim의 지진, Elsweyr와 Valenwood 해안의 폭풍, Chorrol의 Sundering 등으로 정리된다.
 
-Soulburst 이후 Nirn은 Oblivion의 세력에 더 취약해졌고, [[Molag Bal]]은 이 틈을 이용해 [[The Planemeld]]를 추진했다. 영혼과 육체의 연결이 약해진 점은 Soul Shriven, necromancy, ghosts와 wraiths의 증가 같은 현상과 연결된다.
+Soulburst 이후 Nirn은 Oblivion의 세력에 더 취약해졌고, [[Molag Bal]]은 이 틈을 이용해 [[The Planemeld]]를 추진했다. UESP `Lore:Amulet of Kings` ingest는 이 사건을 Nirn이 [[Aurbis]]의 fabric에서 unmoored되고 [[Liminal Barriers]]가 손상된 사건으로도 정리한다. 영혼과 육체의 연결이 약해진 점은 Soul Shriven, necromancy, ghosts와 wraiths의 증가 같은 현상과 연결된다.
 
 ## Political Aftermath
 
@@ -50,3 +53,4 @@ UESP source는 Imperial City의 Mages Guild가 폭발의 책임을 뒤집어쓰�
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Soulburst]]
+- [[UESP - Lore - Amulet of Kings]]

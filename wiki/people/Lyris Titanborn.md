@@ -11,6 +11,7 @@ related:
   - [[Varen Aquilarios]]
   - [[Mannimarco]]
   - [[The Planemeld]]
+  - [[Amulet of Kings]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -22,6 +23,9 @@ last_updated: 2026-05-29
 
 Lyris Titanborn은 [[Five Companions]]의 일원이다. UESP `Lore:Five Companions` ingest에서는 giant blood를 지닌 Nord warrior이자 [[Varen Aquilarios]]의 personal bodyguard로 정리되며, [[Soulburst]] 이후 [[Mannimarco]]에게 사로잡힌다.
 
+UESP `Lore:Amulet of Kings` ingest는 2E 582에 Lyris가 [[The Vestige]], [[Abnur Tharn]], [[Sai Sahan]]과 함께 [[Sancre Tor]]에서 [[Amulet of Kings]]를 회수하는 흐름을 덧붙인다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
+- [[UESP - Lore - Amulet of Kings]]

@@ -10,6 +10,9 @@ related:
   - [[Dragonfires]]
   - [[Amulet of Kings]]
   - [[Soulburst]]
+  - [[Dragonborn]]
+  - [[Liminal Barriers]]
+  - [[Alessia]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -21,6 +24,9 @@ last_updated: 2026-05-29
 
 Akatosh는 [[Dragonfires]]와 [[Amulet of Kings]] ritual의 정당성 문제에 연결되는 divine figure이다. UESP `Lore:Soulburst` ingest에서는 [[Mannimarco]]가 [[Varen Aquilarios]]에게 Akatosh가 dragon blood를 내려줄 수 있다고 속이는 맥락에서 언급된다.
 
+UESP `Lore:Amulet of Kings` ingest는 Akatosh를 [[Alessia]] covenant, [[Chim-el Adabal]], [[Dragonborn]] emperors, [[Liminal Barriers]]의 배후 divine power로 연결한다.
+
 ## Sources
 
 - [[UESP - Lore - Soulburst]]
+- [[UESP - Lore - Amulet of Kings]]
