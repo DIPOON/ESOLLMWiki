@@ -67,3 +67,10 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Varen Aquilarios]] with Five Companions-specific motivation and leadership context.
 - Created initial stubs for [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]], [[Interregnum]], [[Dragonborn]], [[Dragonguard]], [[Cyrodiil]], [[Mundus]], and [[Clivia Tharn]].
 - Left `raw/Online/The Five Companions.md` and `raw/Online/Five Companions Tome.md` for later dedicated ingests.
+
+## [2026-05-29] lint | Post-Five Companions pass
+
+- Checked wiki links against existing page filenames; no missing linked pages found.
+- Checked source-note pages against [[index]] entries; no missing source-note index entries found.
+- Checked processed source paths in source-note frontmatter; no missing processed files found.
+- Checked encyclopedia pages outside `wiki/source-notes/` for `## Sources` sections; no missing sections found.
