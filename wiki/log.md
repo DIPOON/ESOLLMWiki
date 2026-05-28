@@ -105,3 +105,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Mannimarco]], [[Mages Guild]], [[Necromancy]], [[Black Soul Gems]], [[Necromancer's Moon]], [[Vanus Galerion]], [[Clivia Tharn]], [[Abnur Tharn]], [[Soulburst]], [[Three Banners War]], [[Soul Gems]], and [[Molag Bal]].
 - Created initial stub for [[Arcane University]].
 - Kept Imperial Simulacrum, Warp in the West, Sload/Thras, and later Iliac Bay details as broader context to be expanded by dedicated sources.
+
+## [2026-05-29] ingest | UESP Lore:Varen Aquilarios
+
+- Ingested `raw/Lore/Varen Aquilarios.md`.
+- Expanded [[Varen Aquilarios]] from stub to partial person page, covering rebellion, emperor claim, Soulburst, Prophet identity, Harborage role, and final sacrifice ambiguity.
+- Updated [[Five Companions]], [[Soulburst]], [[The Planemeld]], [[The Vestige]], [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]], [[Clivia Tharn]], [[Mannimarco]], [[The Wailing Prison]], [[Castle of the Worm]], and [[God of Schemes]].
+- Created initial stubs for [[Leovic]], [[Longhouse Emperors]], [[Chorrol]], [[Kvatch]], [[Colovian Revolt]], [[Cult of the Ancestor Moth]], [[Elder Scrolls]], [[The Harborage]], [[Halls of Torment]], [[Foundry of Woe]], [[Valley of Blades]], and [[Aetherius]].
+- Preserved uncertainty around Varen's final sacrifice/death because ESO main quest choice affects the outcome.

@@ -25,7 +25,10 @@ Lyris Titanborn은 [[Five Companions]]의 일원이다. UESP `Lore:Five Companio
 
 UESP `Lore:Amulet of Kings` ingest는 2E 582에 Lyris가 [[The Vestige]], [[Abnur Tharn]], [[Sai Sahan]]과 함께 [[Sancre Tor]]에서 [[Amulet of Kings]]를 회수하는 흐름을 덧붙인다.
 
+UESP `Lore:Varen Aquilarios` ingest는 Lyris가 Varen을 [[The Wailing Prison]]에서 해방하기 위해 자신이 대신 갇히는 role을 맡고, 이후 [[Foundry of Woe]]에 수감된다고 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Varen Aquilarios]]

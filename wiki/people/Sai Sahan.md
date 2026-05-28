@@ -25,7 +25,10 @@ Sai Sahan은 [[Five Companions]]의 일원이며 [[Varen Aquilarios]]의 [[Drago
 
 UESP `Lore:Amulet of Kings` ingest는 2E 582에 Sai가 [[The Vestige]], [[Abnur Tharn]], [[Lyris Titanborn]]과 함께 Sancre Tor에서 Amulet을 회수하는 흐름을 덧붙인다.
 
+UESP `Lore:Varen Aquilarios` ingest는 Sai가 [[Halls of Torment]]에서 Amulet의 위치를 밝히도록 고문받았고, Amulet ward를 해제할 key가 [[Valley of Blades]]와 연결된다고 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Varen Aquilarios]]

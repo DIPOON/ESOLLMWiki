@@ -59,6 +59,7 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 - 2E 577: Five Companions가 결성되어 Amulet of Kings를 찾는 원정에 나선다.
 - 2E 578 또는 2E 579: Temple of the One의 의식이 Soulburst로 변질된다.
 - 2E 578-2E 582 사이: Planemeld가 시작된 것으로 정리되지만 source 사이에 시점 모순이 있다.
+- Soulburst 이후: Varen은 The Prophet으로 알려지고, Mannimarco에게 체포되어 Coldharbour에 갇힌다.
 - ESO main quest 시기: The Vestige와 동맹 세력들이 Coldharbour를 반격하고 Planar Vortex를 파괴한다.
 - 이후 Imperial City / White-Gold Tower 사건: Molag Kena가 Planemeld Obverse를 시도하지만 저지된다.
 - God of Schemes: Molag Bal이 격퇴되고, 빼앗긴 영혼과 땅이 회복된다.
@@ -87,3 +88,4 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Dragonfires]]
+- [[UESP - Lore - Varen Aquilarios]]

@@ -17,6 +17,8 @@ related:
   - [[Akatosh]]
   - [[Dragonfires]]
   - [[Sublime Brazier]]
+  - [[The Harborage]]
+  - [[The Wailing Prison]]
 status: stub
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -32,8 +34,11 @@ UESP `Lore:Amulet of Kings` ingest는 [[Abnur Tharn]]의 Amulet ritual이 Vestig
 
 UESP `Lore:Dragonfires` ingest는 Vestige가 [[Sublime Brazier]]를 파괴하려는 [[Malivus]]의 공격을 저지했고, 이후 [[Molag Kena]]의 Planemeld Obverse도 [[White-Gold Tower]]에서 막았다고 덧붙인다.
 
+UESP `Lore:Varen Aquilarios` ingest는 Vestige가 [[The Wailing Prison]]에서 Varen/The Prophet을 구출하고, 이후 [[The Harborage]]에서 그의 guidance를 받으며 Five Companions를 재결집하는 흐름을 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Dragonfires]]
+- [[UESP - Lore - Varen Aquilarios]]

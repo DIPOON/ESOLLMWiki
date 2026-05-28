@@ -41,6 +41,8 @@ UESP `Lore:Five Companions` ingest에 따르면 Five Companions는 [[Varen Aquil
 
 2E 579에 Amulet을 찾은 뒤 [[Imperial City]]에서 ritual을 실행했지만, Mannimarco가 ritual을 오염시켜 [[Soulburst]]를 일으켰다. 그 결과 [[Nirn]]은 [[Mundus]] 안에서 불안정해지고 [[The Planemeld]]에 취약해졌으며, Varen은 사라지고, Sai는 Amulet을 [[Sancre Tor]]에 숨겼으며, Lyris는 사로잡히고, Abnur는 Mannimarco에게 충성을 맹세했다.
 
+UESP `Lore:Varen Aquilarios` ingest는 이후 Varen이 The Prophet이 되어 [[The Harborage]]에서 [[The Vestige]]를 guide하고, 최종적으로 Amulet ritual의 sacrifice 후보 중 하나가 된다고 보강한다.
+
 ## Interpretive Issues
 
 - 현재 문서는 UESP community-reference 기반이다. `Chronicles of the Five Companions` 시리즈를 ingest하면 내부 관점과 chronology를 더 정밀하게 확장해야 한다.
@@ -49,3 +51,4 @@ UESP `Lore:Five Companions` ingest에 따르면 Five Companions는 [[Varen Aquil
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Five Companions]]
+- [[UESP - Lore - Varen Aquilarios]]

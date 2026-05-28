@@ -20,6 +20,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Five Companions]] - UESP community-reference source note for the Five Companions.
 - [[UESP - Lore - Worm Cult]] - UESP community-reference redirect source note for Worm Cult.
 - [[UESP - Lore - Order of the Black Worm]] - UESP community-reference source note for the Worm Cult's canonical UESP lore page.
+- [[UESP - Lore - Varen Aquilarios]] - UESP community-reference source note for Varen Aquilarios.
 
 ## People
 
@@ -31,6 +32,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Drake of Blades]] - ESO figure tied to defense of the Sublime Brazier and Dragonfire Cathedral.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
+- [[Leovic]] - Longhouse Emperor whose decree and death frame Varen Aquilarios's rebellion.
 - [[Lyris Titanborn]] - Five Companions member and Varen Aquilarios's personal bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Martin Septim]] - Third Era figure tied to the final fate of the Amulet of Kings.
@@ -42,44 +44,53 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Sai Sahan]] - Five Companions member who hides the Amulet of Kings at Sancre Tor.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Tiber Septim]] - Later Second Era figure tied to the post-Interregnum recovery of the Amulet.
-- [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
+- [[Varen Aquilarios]] - Emperor, Five Companions leader, and later Prophet tied to the Soulburst.
 - [[Vanus Galerion]] - Powerful mage targeted as a potential power source for the Great Shackle.
 - [[Vastarie]] - Figure tied to black soul gems and Coldharbour.
 
 ## Places
 
 - [[Black Forge]] - Coldharbour forge where Dark Anchors and the Great Shackle are tied to construction.
+- [[Chorrol]] - Cyrodiilic city/region tied to Varen Aquilarios's pre-imperial title.
 - [[Coldharbour]] - Molag Bal's realm and the target realm of the Planemeld.
 - [[Heart's Grief]] - Molag Bal's stronghold in Coldharbour.
+- [[Halls of Torment]] - Coldharbour torture location tied to Sai Sahan and the Amulet of Kings.
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
+- [[Kvatch]] - Cyrodiilic city tied to Varen Aquilarios's pre-imperial title.
 - [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
 - [[Arcane University]] - Imperial City institution displaced by the Worm Cult after the Soulburst.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
+- [[Foundry of Woe]] - Coldharbour location tied to Lyris Titanborn's imprisonment.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
 - [[Tamriel]] - Main continental setting affected by the Soulburst and Planemeld.
 - [[Temple of the One]] - Imperial City ritual site tied to the Amulet of Kings and Dragonfires.
+- [[The Harborage]] - Sanctuary where Varen Aquilarios guides the Vestige.
 - [[The Endless Stair]] - Coldharbour location tied to the Planemeld and Planar Vortex.
 - [[The Lightless Oubliette]] - Coldharbour prison mirroring White-Gold Tower.
 - [[The Wailing Prison]] - Coldharbour prison tied to the Vestige's escape.
+- [[Valley of Blades]] - Hidden refuge tied to Sai Sahan and the Amulet ward.
 - [[Village of the Lost]] - Pocket realm formed from places pulled from Tamriel.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
 ## Factions
 
 - [[Coldharbour Elite Guard]] - Xivkyn-linked personal guard of Molag Bal.
+- [[Cult of the Ancestor Moth]] - Priesthood tied to Elder Scrolls and Varen's Prophet identity.
 - [[Dragonguard]] - Guard order connected to Sai Sahan's role in the Five Companions.
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
 - [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
+- [[Longhouse Emperors]] - Reachman dynasty tied to Leovic and Varen's rebellion.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
 - [[Psijic Order]] - Magical order tied to Mannimarco and Vanus Galerion's early history.
 - [[Worm Cult]] - Necromantic Order of the Black Worm connected to Mannimarco, Molag Bal, and the Planemeld.
 
 ## Events
 
+- [[Colovian Revolt]] - Varen Aquilarios's rebellion against Leovic and the Longhouse Emperors.
 - [[Soulburst]] - Precursor event that weakens Nirn's barriers and enables the Planemeld.
 - [[God of Schemes]] - ESO main quest conclusion tied to Molag Bal's defeat.
 - [[Oblivion Crisis]] - Broader TES comparison point for the Planemeld.
@@ -89,6 +100,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Concepts
 
 - [[Aedra]] - Divine category tied to Akatosh and the Amulet of Kings.
+- [[Aetherius]] - Cosmological destination tied to Varen Aquilarios's post-Planemeld fate.
 - [[Amulet of Kings]] - Artifact central to Dragonfires, the Soulburst, and the final confrontation with Molag Bal.
 - [[Aurbis]] - Broad cosmological frame in which the Soulburst unmoors Nirn.
 - [[Azure Plasm]] - Coldharbour chaotic creatia resembling icy lakes.
@@ -99,6 +111,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dragonborn]] - Dragon-blooded status Varen Aquilarios sought through the Amulet of Kings ritual.
 - [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
+- [[Elder Scrolls]] - Prophetic artifacts tied to Varen Aquilarios's Prophet identity.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
 - [[Interregnum]] - Second Era political context for the Five Companions and the Planemeld.
 - [[Liminal Barriers]] - Boundary between Mundus and Oblivion renewed through Dragonfires.

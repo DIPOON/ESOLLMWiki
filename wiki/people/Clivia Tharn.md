@@ -25,7 +25,10 @@ Clivia Tharn은 [[Abnur Tharn]]의 딸이다. UESP `Lore:Five Companions` ingest
 
 UESP `Lore:Order of the Black Worm` ingest는 Clivia가 Mannimarco의 영향 아래 들어간 뒤 [[Worm Cult]]가 Cyrodiil에서 자유롭게 활동할 수 있었다고 정리한다.
 
+UESP `Lore:Varen Aquilarios` ingest는 Clivia가 [[Leovic]]의 widow였으며, Varen이 Leovic을 죽이고 emperor가 된 뒤 그녀와 결혼해 rule을 consolidate했다고 정리한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Order of the Black Worm]]
+- [[UESP - Lore - Varen Aquilarios]]

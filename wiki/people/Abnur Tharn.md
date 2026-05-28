@@ -30,8 +30,11 @@ UESP `Lore:Amulet of Kings` ingest는 Abnur가 2E 582에 [[The Vestige]], [[Sai 
 
 UESP `Lore:Order of the Black Worm` ingest는 Abnur를 [[Worm Cult]]의 leaders 중 하나로 언급한다. 현재 위키는 이 claim을 UESP community-reference 기반으로만 기록하며, Abnur의 exact role은 전용 source ingest 전까지 확정하지 않는다.
 
+UESP `Lore:Varen Aquilarios` ingest는 Abnur가 Varen의 rebellion을 도왔고, Soulburst 이후 Mannimarco에게 합류한 것처럼 행동해 정보를 얻으려 했으며, [[Castle of the Worm]]에 갇힌 뒤 Vestige 일행에게 rescued된다고 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Order of the Black Worm]]
+- [[UESP - Lore - Varen Aquilarios]]

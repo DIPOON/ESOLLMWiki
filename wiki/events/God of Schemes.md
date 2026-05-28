@@ -27,6 +27,8 @@ God of Schemes는 ESO main quest의 결말부에 해당하는 사건/quest로, [
 
 UESP `Lore:Amulet of Kings` ingest는 [[Abnur Tharn]]이 Amulet ritual로 Vestige에게 [[Akatosh]]의 힘을 부여했고, 이 힘으로 Vestige가 Molag Bal을 물리치고 자신의 soul을 되찾았다고 정리한다.
 
+UESP `Lore:Varen Aquilarios` ingest는 이 ritual에 willing mortal sacrifice가 필요하며, Varen, Sai, Lyris 중 한 명이 sacrifice 후보가 된다고 보강한다.
+
 이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
 
 ## Sources
@@ -34,3 +36,4 @@ UESP `Lore:Amulet of Kings` ingest는 [[Abnur Tharn]]이 Amulet ritual로 Vestig
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Varen Aquilarios]]
