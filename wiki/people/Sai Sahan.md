@@ -1,0 +1,28 @@
+---
+type: person
+name: Sai Sahan
+aliases:
+  - 사이 사한
+era: Second Era
+appears_in:
+  - The Elder Scrolls Online
+related:
+  - [[Five Companions]]
+  - [[Amulet of Kings]]
+  - [[Sancre Tor]]
+  - [[Dragonguard]]
+  - [[The Planemeld]]
+status: stub
+source_priority: eso-first
+last_updated: 2026-05-29
+---
+
+# Sai Sahan
+
+## Summary
+
+Sai Sahan은 [[Five Companions]]의 일원이며 [[Varen Aquilarios]]의 [[Dragonguard]] captain이다. UESP `Lore:Five Companions` ingest에서는 [[Soulburst]] 직후 [[Amulet of Kings]]를 확보해 [[Sancre Tor]]에 숨긴 인물로 정리된다.
+
+## Sources
+
+- [[UESP - Lore - Five Companions]]

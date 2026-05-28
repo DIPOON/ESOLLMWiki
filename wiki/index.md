@@ -15,17 +15,22 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Molag Bal]] - UESP community-reference source note for Molag Bal.
 - [[UESP - Lore - Mannimarco]] - UESP community-reference source note for Mannimarco.
 - [[UESP - Lore - Coldharbour]] - UESP community-reference source note for Coldharbour.
+- [[UESP - Lore - Five Companions]] - UESP community-reference source note for the Five Companions.
 
 ## People
 
+- [[Abnur Tharn]] - Five Companions member, Elder Council Chancellor, and Imperial Battlemage.
 - [[Akatosh]] - Divine figure linked to Dragonfires, dragon blood, and the Amulet of Kings ritual.
 - [[Arkay]] - Divine figure opposed to Molag Bal's necromancy and misuse of souls.
 - [[Boethiah]] - Daedric Prince whose traditions often oppose Molag Bal.
+- [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
+- [[Lyris Titanborn]] - Five Companions member and Varen Aquilarios's personal bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Mannimarco]] - Necromancer whose corrupted ritual enables the Soulburst.
 - [[Molag Kena]] - Xivkyn figure tied to White-Gold Tower and the Planemeld Obverse.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
+- [[Sai Sahan]] - Five Companions member who hides the Amulet of Kings at Sancre Tor.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
 - [[Vanus Galerion]] - Powerful mage targeted as a potential power source for the Great Shackle.
@@ -38,6 +43,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Heart's Grief]] - Molag Bal's stronghold in Coldharbour.
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
+- [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
@@ -50,6 +56,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Factions
 
 - [[Coldharbour Elite Guard]] - Xivkyn-linked personal guard of Molag Bal.
+- [[Dragonguard]] - Guard order connected to Sai Sahan's role in the Five Companions.
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
 - [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
@@ -72,10 +79,13 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Daedra]] - Oblivion beings able to cross into Nirn through Dark Anchors.
 - [[Daedric Princes]] - Powerful Daedric powers such as Molag Bal and Meridia.
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
+- [[Dragonborn]] - Dragon-blooded status Varen Aquilarios sought through the Amulet of Kings ritual.
 - [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
+- [[Interregnum]] - Second Era political context for the Five Companions and the Planemeld.
 - [[Mace of Molag Bal]] - Daedric artifact associated with Molag Bal.
+- [[Mundus]] - Mortal plane context in which the Soulburst leaves Nirn unstable.
 - [[Mortuum Vivicus]] - Relic/weapon tied to Coldharbour, Molag Bal, and Meridia.
 - [[Black Soul Gems]] - Necromantic soul gems tied to Mannimarco and sentient souls.
 - [[Necromancy]] - Magic practice central to Mannimarco and the Worm Cult.

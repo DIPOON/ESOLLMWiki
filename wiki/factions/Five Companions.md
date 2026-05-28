@@ -12,7 +12,17 @@ related:
   - [[Soulburst]]
   - [[Mannimarco]]
   - [[Amulet of Kings]]
-status: stub
+  - [[Varen Aquilarios]]
+  - [[Lyris Titanborn]]
+  - [[Sai Sahan]]
+  - [[Abnur Tharn]]
+  - [[Dragonfires]]
+  - [[Sancre Tor]]
+  - [[Dragonborn]]
+  - [[Dragonguard]]
+  - [[Cyrodiil]]
+  - [[Mundus]]
+status: partial
 source_priority: eso-first
 last_updated: 2026-05-29
 ---
@@ -21,8 +31,21 @@ last_updated: 2026-05-29
 
 ## Summary
 
-Five Companions는 Varen Aquilarios, [[Mannimarco]], Lyris Titanborn, Sai Sahan, Abnur Tharn으로 구성된 집단이다. UESP `Lore:Planemeld` ingest에서는 [[Amulet of Kings]]를 찾는 원정, [[Soulburst]], 그리고 [[Molag Bal]]과의 최종 대결에 연결되는 핵심 집단으로 정리된다.
+Five Companions는 [[Varen Aquilarios]], [[Mannimarco]], [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]]으로 구성된 집단이다. UESP `Lore:Planemeld` ingest에서는 [[Amulet of Kings]]를 찾는 원정, [[Soulburst]], 그리고 [[Molag Bal]]과의 최종 대결에 연결되는 핵심 집단으로 정리된다.
+
+## ESO Context
+
+UESP `Lore:Five Companions` ingest에 따르면 Five Companions는 [[Varen Aquilarios]]가 [[Dragonfires]]를 다시 밝히고 자신의 황권을 정당화하기 위해 lost [[Amulet of Kings]]를 찾으면서 형성되었다. Varen의 ritual 목표는 [[Akatosh]]가 자신의 heritage를 바꾸어 그를 [[Dragonborn]]으로 만들게 하는 것이었다. 구성원은 [[Varen Aquilarios]], [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]], [[Mannimarco]]이다.
+
+각 구성원의 역할은 뚜렷하다. Varen은 집단의 leader이자 emperor이며, Lyris는 personal bodyguard, Sai는 [[Dragonguard]] captain, Abnur는 [[Elder Council]] Chancellor이자 Imperial Battlemage, Mannimarco는 ritual knowledge를 지닌 necromancer로 정리된다.
+
+2E 579에 Amulet을 찾은 뒤 [[Imperial City]]에서 ritual을 실행했지만, Mannimarco가 ritual을 오염시켜 [[Soulburst]]를 일으켰다. 그 결과 [[Nirn]]은 [[Mundus]] 안에서 불안정해지고 [[The Planemeld]]에 취약해졌으며, Varen은 사라지고, Sai는 Amulet을 [[Sancre Tor]]에 숨겼으며, Lyris는 사로잡히고, Abnur는 Mannimarco에게 충성을 맹세했다.
+
+## Interpretive Issues
+
+- 현재 문서는 UESP community-reference 기반이다. `Chronicles of the Five Companions` 시리즈를 ingest하면 내부 관점과 chronology를 더 정밀하게 확장해야 한다.
 
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
+- [[UESP - Lore - Five Companions]]

@@ -59,3 +59,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Hollow City]] and [[Soul Shriven]] with Coldharbour-specific context.
 - Created initial stubs for [[Azure Plasm]], [[The Wailing Prison]], [[Castle of the Worm]], [[The Endless Stair]], [[The Lightless Oubliette]], [[Village of the Lost]], [[Mortuum Vivicus]], [[Vastarie]], and [[Fighters Guild]].
 - Left `raw/Online/Coldharbour.md` for a later zone/gameplay-focused ingest.
+
+## [2026-05-29] ingest | UESP Lore:Five Companions
+
+- Ingested `raw/Lore/Five Companions.md`.
+- Expanded [[Five Companions]] with member roles, Amulet of Kings search, and immediate Soulburst aftermath.
+- Updated [[Varen Aquilarios]] with Five Companions-specific motivation and leadership context.
+- Created initial stubs for [[Lyris Titanborn]], [[Sai Sahan]], [[Abnur Tharn]], [[Interregnum]], [[Dragonborn]], [[Dragonguard]], [[Cyrodiil]], [[Mundus]], and [[Clivia Tharn]].
+- Left `raw/Online/The Five Companions.md` and `raw/Online/Five Companions Tome.md` for later dedicated ingests.

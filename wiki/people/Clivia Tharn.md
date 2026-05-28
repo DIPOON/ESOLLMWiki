@@ -1,0 +1,27 @@
+---
+type: person
+name: Clivia Tharn
+aliases:
+  - 클리비아 탄
+era: Second Era
+appears_in:
+  - The Elder Scrolls Online
+related:
+  - [[Abnur Tharn]]
+  - [[Mannimarco]]
+  - [[Soulburst]]
+  - [[Five Companions]]
+status: stub
+source_priority: eso-first
+last_updated: 2026-05-29
+---
+
+# Clivia Tharn
+
+## Summary
+
+Clivia Tharn은 [[Abnur Tharn]]의 딸이다. UESP `Lore:Five Companions` ingest에서는 [[Soulburst]] 이후 Abnur가 [[Mannimarco]]에게 충성을 맹세하고 Clivia를 Empress Regent로 세운 것으로 정리된다.
+
+## Sources
+
+- [[UESP - Lore - Five Companions]]
