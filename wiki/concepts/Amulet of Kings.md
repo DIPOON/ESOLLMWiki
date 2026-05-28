@@ -36,6 +36,8 @@ ESO Second Era에서 Amulet은 [[Five Companions]]의 원정 목표였다. [[Var
 
 Soulburst 직후 [[Sai Sahan]]은 Amulet을 확보해 [[Sancre Tor]]에 숨겼다. 2E 582에는 [[The Vestige]], [[Abnur Tharn]], Sai Sahan, [[Lyris Titanborn]]이 Sancre Tor에서 Amulet을 회수했고, Mannimarco는 이를 이용해 [[Molag Bal]]을 가두고 자신이 [[Daedric Princes|Daedric Prince]]가 되려 했다. 이후 Abnur는 Amulet ritual로 Vestige에게 Akatosh의 힘을 부여했고, 한 Companion의 희생을 거쳐 Vestige가 [[God of Schemes]]에서 Molag Bal을 격퇴하는 흐름으로 이어진다.
 
+UESP `Lore:Sai Sahan` ingest는 Sai가 Amulet을 숨긴 뒤 [[Halls of Torment]]에서 two years 동안 고문을 받았고, 2E 582 rescue 이후 Amulet recovery에 직접 합류했다고 보강한다.
+
 Molag Bal이 패배한 뒤 Abnur Tharn은 Amulet을 가지고 Cyrodiil로 떠난다. UESP source는 이후 Amulet의 힘이 적어도 한 세대 동안 소진되었고, Abnur 자신도 적절한 lineage를 갖추지 못해 사용할 수 없었다고 정리한다.
 
 ## Broader TES Context
@@ -57,3 +59,4 @@ Source는 Amulet을 [[White-Gold Tower]]의 Stone으로도 정리한다. 즉 Amu
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Sai Sahan]]

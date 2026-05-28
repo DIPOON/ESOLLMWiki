@@ -121,3 +121,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Five Companions]], [[Varen Aquilarios]], [[The Vestige]], [[Sai Sahan]], [[Soul Shriven]], [[Coldharbour]], [[God of Schemes]], and [[Foundry of Woe]].
 - Created initial stubs for [[Nord]], [[Giants]], [[Imperial Legion]], [[Skyrim]], [[Sovngarde]], and [[Jorunn]].
 - Preserved uncertainty around Lyris's possible sacrifice because ESO main quest choice affects the outcome.
+
+## [2026-05-29] ingest | UESP Lore:Sai Sahan
+
+- Ingested `raw/Lore/Sai Sahan.md`.
+- Expanded [[Sai Sahan]] from stub to partial person page, covering Redguard/Yokudan lineage, Dragonguard captain role, Leyawiin liberation, Amulet hiding, Halls of Torment imprisonment, Valley of Blades recovery path, Lyris relationship, and sacrifice ambiguity.
+- Updated [[Dragonguard]], [[Valley of Blades]], [[Halls of Torment]], [[Lyris Titanborn]], [[Five Companions]], [[God of Schemes]], [[Amulet of Kings]], [[The Vestige]], and [[Colovian Revolt]].
+- Created initial stubs for [[Redguard]], [[Bangkorai]], [[Hammerfell]], [[Leyawiin]], [[Bruma]], [[Leki]], [[Yokuda]], [[Sword-singing]], and [[Kasura]].
+- Treated Dragonhold/Elsweyr references as later broader ESO context because the UESP source itself is marked incomplete for those quests.

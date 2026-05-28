@@ -31,6 +31,8 @@ UESP `Lore:Varen Aquilarios` ingest는 이 ritual에 willing mortal sacrifice가
 
 UESP `Lore:Lyris Titanborn` ingest는 Lyris가 sacrifice를 자원했지만, 실제 선택 여부는 unknown으로 남긴다.
 
+UESP `Lore:Sai Sahan` ingest는 Sai 역시 sacrifice를 자원했으며, 선택될 경우 그의 essence가 [[Aetherius]]로 dispersed되어 neither dead nor alive 상태가 되었을 것이라고 설명한다.
+
 이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
 
 ## Sources
@@ -40,3 +42,4 @@ UESP `Lore:Lyris Titanborn` ingest는 Lyris가 sacrifice를 자원했지만, 실
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
+- [[UESP - Lore - Sai Sahan]]

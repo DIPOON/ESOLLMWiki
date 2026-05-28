@@ -38,6 +38,8 @@ UESP `Lore:Varen Aquilarios` ingest는 Vestige가 [[The Wailing Prison]]에서 V
 
 UESP `Lore:Lyris Titanborn` ingest는 Vestige가 Coldharbour에서 Lyris와 함께 Prophet을 구출했고, Lyris가 대신 갇힌 뒤 다시 그녀를 rescue하는 main quest 흐름을 보강한다.
 
+UESP `Lore:Sai Sahan` ingest는 Vestige가 [[Halls of Torment]]에서 Sai를 rescue하고, 이후 Amulet recovery를 함께 진행했다고 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
@@ -45,3 +47,4 @@ UESP `Lore:Lyris Titanborn` ingest는 Vestige가 Coldharbour에서 Lyris와 함�
 - [[UESP - Lore - Dragonfires]]
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
+- [[UESP - Lore - Sai Sahan]]

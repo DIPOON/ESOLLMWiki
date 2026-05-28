@@ -22,6 +22,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Order of the Black Worm]] - UESP community-reference source note for the Worm Cult's canonical UESP lore page.
 - [[UESP - Lore - Varen Aquilarios]] - UESP community-reference source note for Varen Aquilarios.
 - [[UESP - Lore - Lyris Titanborn]] - UESP community-reference source note for Lyris Titanborn.
+- [[UESP - Lore - Sai Sahan]] - UESP community-reference source note for Sai Sahan.
 
 ## People
 
@@ -33,7 +34,9 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Drake of Blades]] - ESO figure tied to defense of the Sublime Brazier and Dragonfire Cathedral.
 - [[Jorunn]] - Skyrim king connected to Lyris Titanborn's later ESO activity.
+- [[Kasura]] - Sai Sahan's mentor at the Valley of Blades.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
+- [[Leki]] - Yokudan Sword-Saint tied to Sai Sahan's lineage.
 - [[Leovic]] - Longhouse Emperor whose decree and death frame Varen Aquilarios's rebellion.
 - [[Lyris Titanborn]] - Giant-blooded Nord, Five Companions member, and Varen's bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
@@ -43,7 +46,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Malivus]] - Xivkyn General sent to destroy the Sublime Brazier.
 - [[Molag Kena]] - Xivkyn figure tied to White-Gold Tower and the Planemeld Obverse.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
-- [[Sai Sahan]] - Five Companions member who hides the Amulet of Kings at Sancre Tor.
+- [[Sai Sahan]] - Redguard swordmaster and Dragonguard captain who hides the Amulet at Sancre Tor.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Tiber Septim]] - Later Second Era figure tied to the post-Interregnum recovery of the Amulet.
 - [[Varen Aquilarios]] - Emperor, Five Companions leader, and later Prophet tied to the Soulburst.
@@ -55,6 +58,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Black Forge]] - Coldharbour forge where Dark Anchors and the Great Shackle are tied to construction.
 - [[Chorrol]] - Cyrodiilic city/region tied to Varen Aquilarios's pre-imperial title.
 - [[Coldharbour]] - Molag Bal's realm and the target realm of the Planemeld.
+- [[Bruma]] - Cyrodiilic city tied to the rebellion against Leovic.
 - [[Heart's Grief]] - Molag Bal's stronghold in Coldharbour.
 - [[Halls of Torment]] - Coldharbour torture location tied to Sai Sahan and the Amulet of Kings.
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
@@ -63,9 +67,12 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
 - [[Arcane University]] - Imperial City institution displaced by the Worm Cult after the Soulburst.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
+- [[Bangkorai]] - Region tied to Sai Sahan's origin.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
 - [[Foundry of Woe]] - Coldharbour location tied to Lyris Titanborn's imprisonment.
+- [[Hammerfell]] - Redguard province tied to Sai Sahan.
+- [[Leyawiin]] - Cyrodiilic city Sai Sahan is renowned for liberating.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
 - [[Skyrim]] - Nordic province tied to Lyris Titanborn's origin and later activity.
 - [[Tamriel]] - Main continental setting affected by the Soulburst and Planemeld.
@@ -75,6 +82,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[The Lightless Oubliette]] - Coldharbour prison mirroring White-Gold Tower.
 - [[The Wailing Prison]] - Coldharbour prison tied to the Vestige's escape.
 - [[Valley of Blades]] - Hidden refuge tied to Sai Sahan and the Amulet ward.
+- [[Yokuda]] - Redguard/Yokudan origin context tied to Sai Sahan and sword-singing.
 - [[Village of the Lost]] - Pocket realm formed from places pulled from Tamriel.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
@@ -131,10 +139,12 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Oblivion]] - Cosmic realm whose boundary with Nirn is weakened by the Soulburst.
 - [[Planar Vortex]] - Inter-planar convergence space tied to the Planemeld's completion.
 - [[Red Diamond Guardians]] - Mysterious figures reported in Imperial City after the Soulburst.
+- [[Redguard]] - People/race context for Sai Sahan and Hammerfell.
 - [[Shattered Void]] - Distorted space formed when objects are pulled by a Dark Anchor.
 - [[Soul Gems]] - Magical objects tied to soul trapping and Molag Bal's soul collection.
 - [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
 - [[Sovngarde]] - Nord afterlife context tied to Lyris Titanborn's possible sacrifice.
+- [[Sword-singing]] - Lost Yokudan martial art Sai Sahan attempted to revive.
 - [[Sublime Brazier]] - Sacred cauldron tied to lighting the Dragonfires.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
 - [[Towers]] - Broader TES cosmology concept connected to White-Gold Tower and the Amulet.

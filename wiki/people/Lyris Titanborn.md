@@ -46,6 +46,8 @@ Coldharbour에서 Lyris는 [[Soul Shriven]] uprising을 이끌었고, [[The Vest
 
 Source는 Lyris와 [[Sai Sahan]]이 서로 romantic feelings를 가졌다고 정리하며, Sai가 그녀를 "Snow Lily"라고 불렀다고 덧붙인다. 이 관계는 이후 Sai Sahan source ingest에서 더 정밀하게 확인해야 한다.
 
+UESP `Lore:Sai Sahan` ingest도 두 사람이 quest 과정에서 particularly close해졌다고 보강한다.
+
 ## Post-Planemeld Context
 
 Amulet ritual에서 Lyris는 자신을 sacrifice하겠다고 제안한다. Source는 실제 선택 여부는 unknown으로 남기며, 만약 sacrifice되었다면 그녀가 [[Sovngarde]]의 Hall of Valor로 보이는 곳을 경험한 뒤 다시 [[Skyrim]]에서 깨어났다고 정리한다.
@@ -63,3 +65,4 @@ Molag Bal 패배 이후 Lyris는 Sai가 Dragonguard wisdom을 되찾는 일을 �
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
+- [[UESP - Lore - Sai Sahan]]

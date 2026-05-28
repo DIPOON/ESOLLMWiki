@@ -45,6 +45,8 @@ UESP `Lore:Varen Aquilarios` ingest는 이후 Varen이 The Prophet이 되어 [[T
 
 UESP `Lore:Lyris Titanborn` ingest는 Lyris가 Varen의 personal bodyguard였고, [[Soulburst]] 이후 Varen 살해와 Amulet theft 의혹을 받았으며, final Amulet ritual에서 sacrifice를 자원한 후보였다고 보강한다.
 
+UESP `Lore:Sai Sahan` ingest는 Sai가 [[Dragonguard]] captain이자 Redguard swordmaster로서 Five Companions에 참여했고, Soulburst 직후 [[Amulet of Kings]]를 [[Sancre Tor]]에 숨긴 핵심 행위를 보강한다.
+
 ## Interpretive Issues
 
 - 현재 문서는 UESP community-reference 기반이다. `Chronicles of the Five Companions` 시리즈를 ingest하면 내부 관점과 chronology를 더 정밀하게 확장해야 한다.
@@ -55,3 +57,4 @@ UESP `Lore:Lyris Titanborn` ingest는 Lyris가 Varen의 personal bodyguard였고
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
+- [[UESP - Lore - Sai Sahan]]
