@@ -43,3 +43,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Coldharbour]], [[Meridia]], and [[Daedra]] with Molag Bal-specific context.
 - Created initial stubs for [[Daedric Princes]], [[Vampires]], [[Lamae Bal]], [[House of Troubles]], [[Xivkyn]], [[Coldharbour Elite Guard]], [[Heart's Grief]], [[Mace of Molag Bal]], [[Arkay]], and [[Boethiah]].
 - Left `raw/Online/Molag Bal.md` for a later quest-event/gameplay-focused ingest.
+
+## [2026-05-29] ingest | UESP Lore:Mannimarco
+
+- Ingested `raw/Lore/Mannimarco.md`.
+- Expanded [[Mannimarco]] from stub to partial person page.
+- Updated [[Worm Cult]], [[Vanus Galerion]], [[Mages Guild]], and [[Arkay]] with Mannimarco-specific context.
+- Created initial stubs for [[Necromancy]], [[Psijic Order]], [[Necromancer's Moon]], [[Black Soul Gems]], [[Soul Gems]], [[Artaeum]], [[Sancre Tor]], and [[Shadow of Sancre Tor]].
+- Left `raw/Lore/Mannimarco, King of Worms.md` and `raw/Online/Mannimarco.md` for later dedicated ingests.

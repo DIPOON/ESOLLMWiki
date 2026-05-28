@@ -13,6 +13,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Soulburst]] - UESP community-reference source note for the Soulburst.
 - [[UESP - Lore - Dark Anchors]] - UESP community-reference source note for Dark Anchors.
 - [[UESP - Lore - Molag Bal]] - UESP community-reference source note for Molag Bal.
+- [[UESP - Lore - Mannimarco]] - UESP community-reference source note for Mannimarco.
 
 ## People
 
@@ -35,6 +36,8 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Heart's Grief]] - Molag Bal's stronghold in Coldharbour.
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
+- [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
+- [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
 ## Factions
@@ -43,6 +46,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
+- [[Psijic Order]] - Magical order tied to Mannimarco and Vanus Galerion's early history.
 - [[Worm Cult]] - Necromantic cult connected to Mannimarco and Molag Bal.
 
 ## Events
@@ -63,11 +67,15 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
 - [[Mace of Molag Bal]] - Daedric artifact associated with Molag Bal.
+- [[Black Soul Gems]] - Necromantic soul gems tied to Mannimarco and sentient souls.
+- [[Necromancy]] - Magic practice central to Mannimarco and the Worm Cult.
+- [[Necromancer's Moon]] - Broader TES divine form associated with Mannimarco's ascension.
 - [[Nirn]] - Mortal world targeted by the Planemeld.
 - [[Oblivion]] - Cosmic realm whose boundary with Nirn is weakened by the Soulburst.
 - [[Planar Vortex]] - Inter-planar convergence space tied to the Planemeld's completion.
 - [[Red Diamond Guardians]] - Mysterious figures reported in Imperial City after the Soulburst.
 - [[Shattered Void]] - Distorted space formed when objects are pulled by a Dark Anchor.
+- [[Soul Gems]] - Magical objects tied to soul trapping and Molag Bal's soul collection.
 - [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
 - [[Tyranite Calx]] - Interstitial alloy used in Dark Anchor construction.
@@ -80,4 +88,4 @@ No text pages yet.
 
 ## Quests
 
-No quest pages yet.
+- [[Shadow of Sancre Tor]] - ESO main quest event tied to Mannimarco's defeat.
