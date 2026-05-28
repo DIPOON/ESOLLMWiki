@@ -137,3 +137,10 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Elder Council]], [[Clivia Tharn]], [[Five Companions]], [[Amulet of Kings]], [[God of Schemes]], [[Three Banners War]], [[The Vestige]], and [[Worm Cult]].
 - Created initial stubs for [[House Tharn]], [[Nibenay]], [[Imperial Battlemage of Tamriel]], [[Wrathstone]], [[Elsweyr]], [[Dragons]], [[Khamira]], [[Euraxia Tharn]], [[Kaalgrontiid]], [[Dragonhold]], and [[Aeonstone]].
 - Treated Rage of Dragons and Dragonhold material as later ESO context, with Abnur's final survival left unclear.
+
+## [2026-05-29] lint | Post-Five Companions character pass
+
+- Checked wiki links against existing page filenames after Varen, Lyris, Sai, and Abnur ingests; no missing linked pages found.
+- Checked source-note pages against [[index]] entries; no missing source-note index entries found.
+- Checked processed source paths in source-note frontmatter; no missing processed files found.
+- Checked encyclopedia pages outside `wiki/source-notes/` for `## Sources` sections; no missing sections found.
