@@ -30,3 +30,4 @@ UESP `Lore:Mannimarco` ingest는 Worm Cult를 Mannimarco가 Psijic Order에서 �
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Mannimarco]]
+- [[UESP - Lore - Worm Cult]]

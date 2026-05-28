@@ -90,3 +90,10 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Liminal Barriers]], [[Temple of the One]], [[Akatosh]], [[The Vestige]], [[Molag Bal]], [[Molag Kena]], [[Tiber Septim]], [[Martin Septim]], [[Mehrunes Dagon]], [[Oblivion Crisis]], and [[The Planemeld]].
 - Created initial stubs for [[Sublime Brazier]], [[Dragonfire Cathedral]], [[Drake of Blades]], and [[Malivus]].
 - Left `raw/Online/The Sublime Brazier.md` and direct Drake of Blades dialogue sources for later dedicated ingests.
+
+## [2026-05-29] ingest | UESP Lore:Worm Cult
+
+- Ingested `raw/Lore/Worm Cult.md` as a redirect source.
+- Confirmed UESP redirects `Lore:Worm Cult` to `Lore:Order of the Black Worm`.
+- Updated [[Worm Cult]] sources with the redirect source note.
+- Left `raw/Lore/Order of the Black Worm.md` for the dedicated faction-history ingest.

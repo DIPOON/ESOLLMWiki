@@ -18,6 +18,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Mannimarco]] - UESP community-reference source note for Mannimarco.
 - [[UESP - Lore - Coldharbour]] - UESP community-reference source note for Coldharbour.
 - [[UESP - Lore - Five Companions]] - UESP community-reference source note for the Five Companions.
+- [[UESP - Lore - Worm Cult]] - UESP community-reference redirect source note for Worm Cult.
 
 ## People
 
