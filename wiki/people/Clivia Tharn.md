@@ -27,8 +27,11 @@ UESP `Lore:Order of the Black Worm` ingest는 Clivia가 Mannimarco의 영향 아
 
 UESP `Lore:Varen Aquilarios` ingest는 Clivia가 [[Leovic]]의 widow였으며, Varen이 Leovic을 죽이고 emperor가 된 뒤 그녀와 결혼해 rule을 consolidate했다고 정리한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Clivia가 Abnur의 sixteenth daughter이며, Abnur가 young age부터 Ruby Throne을 위해 groomed했다고 보강한다.
+
 ## Sources
 
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Order of the Black Worm]]
 - [[UESP - Lore - Varen Aquilarios]]
+- [[UESP - Lore - Abnur Tharn]]

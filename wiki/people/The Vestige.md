@@ -40,6 +40,8 @@ UESP `Lore:Lyris Titanborn` ingest는 Vestige가 Coldharbour에서 Lyris와 함�
 
 UESP `Lore:Sai Sahan` ingest는 Vestige가 [[Halls of Torment]]에서 Sai를 rescue하고, 이후 Amulet recovery를 함께 진행했다고 보강한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Vestige가 Abnur를 Coldharbour에서 rescue하고, later Elsweyr/Dragonhold arc에서도 Abnur와 함께 dragon threat를 수습했다고 broader ESO context를 덧붙인다.
+
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
@@ -48,3 +50,4 @@ UESP `Lore:Sai Sahan` ingest는 Vestige가 [[Halls of Torment]]에서 Sai를 res
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
 - [[UESP - Lore - Sai Sahan]]
+- [[UESP - Lore - Abnur Tharn]]

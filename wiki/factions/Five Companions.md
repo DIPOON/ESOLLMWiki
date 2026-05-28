@@ -47,6 +47,8 @@ UESP `Lore:Lyris Titanborn` ingest는 Lyris가 Varen의 personal bodyguard였고
 
 UESP `Lore:Sai Sahan` ingest는 Sai가 [[Dragonguard]] captain이자 Redguard swordmaster로서 Five Companions에 참여했고, Soulburst 직후 [[Amulet of Kings]]를 [[Sancre Tor]]에 숨긴 핵심 행위를 보강한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Abnur가 Longhouse Emperors와 Varen's rebellion 양쪽에 걸친 Imperial continuity figure였고, final Amulet ritual을 수행할 수 있었기 때문에 sacrifice 대상이 될 수 없었다고 보강한다.
+
 ## Interpretive Issues
 
 - 현재 문서는 UESP community-reference 기반이다. `Chronicles of the Five Companions` 시리즈를 ingest하면 내부 관점과 chronology를 더 정밀하게 확장해야 한다.
@@ -58,3 +60,4 @@ UESP `Lore:Sai Sahan` ingest는 Sai가 [[Dragonguard]] captain이자 Redguard sw
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
 - [[UESP - Lore - Sai Sahan]]
+- [[UESP - Lore - Abnur Tharn]]

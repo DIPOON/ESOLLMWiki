@@ -46,6 +46,8 @@ Alliance War 무렵 2E 582에 Order는 Mannimarco의 Tamriel-wide plots와 [[Mol
 
 이 시기의 공식 명칭은 brief Imperial charter 아래에서 Fellowship of Anchorites였다고 정리된다. 현재 위키에서는 이것을 별도 faction으로 분리하지 않고 [[Worm Cult]]의 alias와 political cover identity로 취급한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Abnur가 Mannimarco에게 loyalty를 pledge한 뒤 Imperial City stewardship을 얻었고, Mannimarco가 Mages Guild를 내쫓아 necromancy dominance를 확보하려 했다고 보강한다.
+
 ## Broader TES Context
 
 후대 broader TES context에서 Order는 Imperial Simulacrum, Warp in the West, [[Necromancer's Moon]]과 연결된다. UESP source는 Warp 이후 cultists가 Mannimarco를 King of Worms가 아니라 God of Worms로 믿게 되었고, Necromancer's Moon의 light가 grand soul gems를 [[Black Soul Gems]]로 변환하는 altar practice와 연결된다고 정리한다.
@@ -63,3 +65,4 @@ Alliance War 무렵 2E 582에 Order는 Mannimarco의 Tamriel-wide plots와 [[Mol
 - [[UESP - Lore - Mannimarco]]
 - [[UESP - Lore - Worm Cult]]
 - [[UESP - Lore - Order of the Black Worm]]
+- [[UESP - Lore - Abnur Tharn]]

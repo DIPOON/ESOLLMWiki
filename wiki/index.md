@@ -23,6 +23,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Varen Aquilarios]] - UESP community-reference source note for Varen Aquilarios.
 - [[UESP - Lore - Lyris Titanborn]] - UESP community-reference source note for Lyris Titanborn.
 - [[UESP - Lore - Sai Sahan]] - UESP community-reference source note for Sai Sahan.
+- [[UESP - Lore - Abnur Tharn]] - UESP community-reference source note for Abnur Tharn.
 
 ## People
 
@@ -33,8 +34,11 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Boethiah]] - Daedric Prince whose traditions often oppose Molag Bal.
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
 - [[Drake of Blades]] - ESO figure tied to defense of the Sublime Brazier and Dragonfire Cathedral.
+- [[Euraxia Tharn]] - House Tharn figure tied to later Elsweyr conflict.
 - [[Jorunn]] - Skyrim king connected to Lyris Titanborn's later ESO activity.
+- [[Kaalgrontiid]] - Dragon antagonist tied to Abnur Tharn's later Dragonhold story.
 - [[Kasura]] - Sai Sahan's mentor at the Valley of Blades.
+- [[Khamira]] - Elsweyr figure tied to Abnur Tharn's later dragon arc.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
 - [[Leki]] - Yokudan Sword-Saint tied to Sai Sahan's lineage.
 - [[Leovic]] - Longhouse Emperor whose decree and death frame Varen Aquilarios's rebellion.
@@ -64,12 +68,15 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
 - [[Kvatch]] - Cyrodiilic city tied to Varen Aquilarios's pre-imperial title.
+- [[Nibenay]] - Cyrodiilic region tied to House Tharn and Abnur Tharn.
 - [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
 - [[Arcane University]] - Imperial City institution displaced by the Worm Cult after the Soulburst.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Bangkorai]] - Region tied to Sai Sahan's origin.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
 - [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
+- [[Dragonhold]] - Later ESO location tied to Kaalgrontiid and Abnur Tharn's unclear fate.
+- [[Elsweyr]] - Later ESO dragon arc setting tied to Abnur Tharn.
 - [[Foundry of Woe]] - Coldharbour location tied to Lyris Titanborn's imprisonment.
 - [[Hammerfell]] - Redguard province tied to Sai Sahan.
 - [[Leyawiin]] - Cyrodiilic city Sai Sahan is renowned for liberating.
@@ -94,6 +101,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Elder Council]] - Imperial institution involved in the political aftermath of the Soulburst.
 - [[Five Companions]] - Group tied to the Soulburst and the final confrontation with Molag Bal.
 - [[Fighters Guild]] - Major guild involved in the Coldharbour invasion against the Planemeld.
+- [[House Tharn]] - Nibenese noble family tied to Abnur, Clivia, and later Elsweyr politics.
 - [[Imperial Legion]] - Cyrodiilic military institution tied to Lyris Titanborn and Varen's rebellion.
 - [[Longhouse Emperors]] - Reachman dynasty tied to Leovic and Varen's rebellion.
 - [[Mages Guild]] - Major guild tied to the Soulburst aftermath and Planemeld resistance.
@@ -113,6 +121,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 
 - [[Aedra]] - Divine category tied to Akatosh and the Amulet of Kings.
 - [[Aetherius]] - Cosmological destination tied to Varen Aquilarios's post-Planemeld fate.
+- [[Aeonstone]] - Later Dragonhold arc material tied to Kaalgrontiid's ascension attempt.
 - [[Amulet of Kings]] - Artifact central to Dragonfires, the Soulburst, and the final confrontation with Molag Bal.
 - [[Aurbis]] - Broad cosmological frame in which the Soulburst unmoors Nirn.
 - [[Azure Plasm]] - Coldharbour chaotic creatia resembling icy lakes.
@@ -122,10 +131,12 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
 - [[Dragonborn]] - Dragon-blooded status Varen Aquilarios sought through the Amulet of Kings ritual.
 - [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
+- [[Dragons]] - Later Elsweyr/Dragonhold threat tied to Abnur Tharn.
 - [[Dunmer]] - Elven people whose religious context includes Molag Bal as part of the House of Troubles.
 - [[Elder Scrolls]] - Prophetic artifacts tied to Varen Aquilarios's Prophet identity.
 - [[Giants]] - Giant ancestry context for Lyris Titanborn.
 - [[House of Troubles]] - Dunmer religious category in which Molag Bal appears.
+- [[Imperial Battlemage of Tamriel]] - Imperial title held by Abnur Tharn.
 - [[Interregnum]] - Second Era political context for the Five Companions and the Planemeld.
 - [[Liminal Barriers]] - Boundary between Mundus and Oblivion renewed through Dragonfires.
 - [[Mace of Molag Bal]] - Daedric artifact associated with Molag Bal.
@@ -147,6 +158,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Sword-singing]] - Lost Yokudan martial art Sai Sahan attempted to revive.
 - [[Sublime Brazier]] - Sacred cauldron tied to lighting the Dragonfires.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
+- [[Wrathstone]] - Later ESO artifact/map tied to Abnur Tharn's search for a war-ending weapon.
 - [[Towers]] - Broader TES cosmology concept connected to White-Gold Tower and the Amulet.
 - [[Tyranite Calx]] - Interstitial alloy used in Dark Anchor construction.
 - [[Vampires]] - Undead beings whose origin lore is tied to Molag Bal.

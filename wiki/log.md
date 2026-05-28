@@ -129,3 +129,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Dragonguard]], [[Valley of Blades]], [[Halls of Torment]], [[Lyris Titanborn]], [[Five Companions]], [[God of Schemes]], [[Amulet of Kings]], [[The Vestige]], and [[Colovian Revolt]].
 - Created initial stubs for [[Redguard]], [[Bangkorai]], [[Hammerfell]], [[Leyawiin]], [[Bruma]], [[Leki]], [[Yokuda]], [[Sword-singing]], and [[Kasura]].
 - Treated Dragonhold/Elsweyr references as later broader ESO context because the UESP source itself is marked incomplete for those quests.
+
+## [2026-05-29] ingest | UESP Lore:Abnur Tharn
+
+- Ingested `raw/Lore/Abnur Tharn.md`.
+- Expanded [[Abnur Tharn]] from stub to partial person page, covering Imperial offices, House Tharn role, Varen's rebellion, Soulburst aftermath, final Amulet ritual, and later Elsweyr/Dragonhold context.
+- Updated [[Elder Council]], [[Clivia Tharn]], [[Five Companions]], [[Amulet of Kings]], [[God of Schemes]], [[Three Banners War]], [[The Vestige]], and [[Worm Cult]].
+- Created initial stubs for [[House Tharn]], [[Nibenay]], [[Imperial Battlemage of Tamriel]], [[Wrathstone]], [[Elsweyr]], [[Dragons]], [[Khamira]], [[Euraxia Tharn]], [[Kaalgrontiid]], [[Dragonhold]], and [[Aeonstone]].
+- Treated Rage of Dragons and Dragonhold material as later ESO context, with Abnur's final survival left unclear.

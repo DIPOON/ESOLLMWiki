@@ -22,7 +22,10 @@ Three Banners War는 ESO 시기의 Tamriel을 분열시킨 alliance 전쟁이다
 
 UESP `Lore:Order of the Black Worm` ingest는 Alliance War circa 2E 582에 [[Worm Cult]]가 Mannimarco의 plots와 Molag Bal의 Planemeld를 도왔다고 정리한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Tharn family와 Daedric Princes의 dealings가 알려진 것이 Daggerfall Covenant, Ebonheart Pact, Aldmeri Dominion의 Cyrodiil invasion과 Three Banners War의 계기가 되었다고 정리한다. 이 claim은 UESP community-reference 기반으로 두고 dedicated alliance source ingest 후 조정한다.
+
 ## Sources
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Order of the Black Worm]]
+- [[UESP - Lore - Abnur Tharn]]

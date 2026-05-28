@@ -33,6 +33,8 @@ UESP `Lore:Lyris Titanborn` ingest는 Lyris가 sacrifice를 자원했지만, 실
 
 UESP `Lore:Sai Sahan` ingest는 Sai 역시 sacrifice를 자원했으며, 선택될 경우 그의 essence가 [[Aetherius]]로 dispersed되어 neither dead nor alive 상태가 되었을 것이라고 설명한다.
 
+UESP `Lore:Abnur Tharn` ingest는 Abnur가 final Amulet ritual을 수행한 유일한 ritual-knower였기 때문에 sacrifice 대상이 될 수 없었다고 보강한다.
+
 이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
 
 ## Sources
@@ -43,3 +45,4 @@ UESP `Lore:Sai Sahan` ingest는 Sai 역시 sacrifice를 자원했으며, 선택�
 - [[UESP - Lore - Varen Aquilarios]]
 - [[UESP - Lore - Lyris Titanborn]]
 - [[UESP - Lore - Sai Sahan]]
+- [[UESP - Lore - Abnur Tharn]]

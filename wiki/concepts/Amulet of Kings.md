@@ -38,6 +38,8 @@ Soulburst 직후 [[Sai Sahan]]은 Amulet을 확보해 [[Sancre Tor]]에 숨겼�
 
 UESP `Lore:Sai Sahan` ingest는 Sai가 Amulet을 숨긴 뒤 [[Halls of Torment]]에서 two years 동안 고문을 받았고, 2E 582 rescue 이후 Amulet recovery에 직접 합류했다고 보강한다.
 
+UESP `Lore:Abnur Tharn` ingest는 final ritual에서 Abnur가 Amulet을 사용해 Vestige에게 Akatosh의 power를 imbue했으며, Molag Bal defeat 이후 Amulet을 가지고 Cyrodiil로 떠났지만 Amulet의 power와 lineage 문제로 사용할 수 없었다고 보강한다.
+
 Molag Bal이 패배한 뒤 Abnur Tharn은 Amulet을 가지고 Cyrodiil로 떠난다. UESP source는 이후 Amulet의 힘이 적어도 한 세대 동안 소진되었고, Abnur 자신도 적절한 lineage를 갖추지 못해 사용할 수 없었다고 정리한다.
 
 ## Broader TES Context
@@ -60,3 +62,4 @@ Source는 Amulet을 [[White-Gold Tower]]의 Stone으로도 정리한다. 즉 Amu
 - [[UESP - Lore - Five Companions]]
 - [[UESP - Lore - Amulet of Kings]]
 - [[UESP - Lore - Sai Sahan]]
+- [[UESP - Lore - Abnur Tharn]]
