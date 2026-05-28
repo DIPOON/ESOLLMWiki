@@ -41,6 +41,8 @@ Planemeld의 전사는 [[Varen Aquilarios]]의 반란과 [[Five Companions]]의 
 
 Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel 곳곳에 내려와 Nirn의 일부를 Coldharbour로 끌어당기고, Daedra가 Nirn으로 침입할 통로를 열었다. UESP 정리는 이 장치들이 Coldharbour의 [[The Great Shackle]] 및 [[Planar Vortex]]와 연결되어 Planemeld를 완성하려 했다고 설명한다.
 
+`Lore:Dark Anchors` ingest는 이 구조를 더 구체화한다. Dark Anchors는 [[Black Forge]]에서 제작되었고, 단일 Anchor도 Nirn의 일부를 Coldharbour로 끌어당길 수 있었다. [[The Great Shackle]]은 ultimate Dark Anchor로서 Planemeld를 완성할 수 있는 장치였으며, 그 과정에서 [[Planar Vortex]]라는 별도 위협을 생성했다.
+
 이에 맞선 세력은 분열된 alliances만이 아니었다. [[Meridia]]의 개입, Fighters Guild와 Mages Guild의 협력, Vanus Galerion의 행동, Hollow City에 모인 침공군, 그리고 [[The Vestige]]의 역할이 Planemeld 저지의 중심으로 정리된다. Planar Vortex가 파괴되면서 Molag Bal의 진행 상황은 크게 되돌려졌고, 이후 [[God of Schemes]] 사건에서 Vestige가 Amulet of Kings와 Five Companions의 희생을 통해 Molag Bal을 격퇴한다.
 
 ## Broader TES Context
@@ -81,3 +83,4 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Soulburst]]
+- [[UESP - Lore - Dark Anchors]]

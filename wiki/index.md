@@ -20,10 +20,13 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
+- [[Vanus Galerion]] - Powerful mage targeted as a potential power source for the Great Shackle.
 
 ## Places
 
+- [[Black Forge]] - Coldharbour forge where Dark Anchors and the Great Shackle are tied to construction.
 - [[Coldharbour]] - Molag Bal's realm and the target realm of the Planemeld.
+- [[Hollow City]] - Coldharbour sanctuary used by the Planemeld counter-invasion.
 - [[Imperial City]] - Center of the Soulburst and key Planemeld location.
 - [[White-Gold Tower]] - Imperial City Tower connected to the Planemeld and Planemeld Obverse.
 
@@ -43,13 +46,17 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Concepts
 
 - [[Amulet of Kings]] - Artifact central to the Soulburst and the final confrontation with Molag Bal.
+- [[Daedra]] - Oblivion beings able to cross into Nirn through Dark Anchors.
 - [[Dark Anchors]] - Daedric interplanar devices used in the Planemeld.
 - [[Dragonfires]] - Imperial covenant fire tied to the Amulet of Kings ritual.
 - [[Nirn]] - Mortal world targeted by the Planemeld.
 - [[Oblivion]] - Cosmic realm whose boundary with Nirn is weakened by the Soulburst.
 - [[Planar Vortex]] - Inter-planar convergence space tied to the Planemeld's completion.
 - [[Red Diamond Guardians]] - Mysterious figures reported in Imperial City after the Soulburst.
+- [[Shattered Void]] - Distorted space formed when objects are pulled by a Dark Anchor.
+- [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
+- [[Tyranite Calx]] - Interstitial alloy used in Dark Anchor construction.
 
 ## Texts
 

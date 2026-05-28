@@ -20,3 +20,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Expanded [[Soulburst]] from stub to partial event page.
 - Updated [[The Planemeld]] and [[Mannimarco]] with Soulburst-specific details.
 - Created initial stubs for [[Varen Aquilarios]], [[Akatosh]], [[Dragonfires]], [[Nirn]], [[Oblivion]], [[Imperial City]], [[Mages Guild]], [[Elder Council]], and [[Red Diamond Guardians]].
+
+## [2026-05-29] ingest | UESP Lore:Dark Anchors
+
+- Ingested `raw/Lore/Dark Anchors.md`.
+- Treated `raw/Lore/Dark Anchor.md` as a redirect to the plural Lore source and included it in the processed bundle.
+- Expanded [[Dark Anchors]] from stub to partial concept page.
+- Updated [[The Planemeld]], [[The Great Shackle]], [[Planar Vortex]], and [[Coldharbour]] with Dark Anchor construction, power-source, and Great Shackle details.
+- Created initial stubs for [[Black Forge]], [[Tyranite Calx]], [[Shattered Void]], [[Soul Shriven]], [[Vanus Galerion]], [[Daedra]], and [[Hollow City]].
