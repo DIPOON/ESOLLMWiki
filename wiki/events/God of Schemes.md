@@ -1,0 +1,32 @@
+---
+type: quest
+name: God of Schemes
+aliases:
+  - The God of Schemes
+  - 계략의 신
+era: Second Era
+appears_in:
+  - The Elder Scrolls Online
+related:
+  - [[The Planemeld]]
+  - [[Molag Bal]]
+  - [[The Vestige]]
+  - [[Amulet of Kings]]
+  - [[Five Companions]]
+status: stub
+source_priority: eso-first
+last_updated: 2026-05-29
+---
+
+# God of Schemes
+
+## Summary
+
+God of Schemes는 ESO main quest의 결말부에 해당하는 사건/quest로, [[The Vestige]]가 [[Amulet of Kings]]와 [[Five Companions]]의 희생을 통해 [[Molag Bal]]을 격퇴하는 맥락에서 현재 위키에 연결되어 있다.
+
+이 페이지는 lint에서 발견된 누락 링크를 해소하기 위한 stub이다. 전용 source ingest 전까지는 [[The Planemeld]]와 관련 source notes에 근거한 최소 설명만 유지한다.
+
+## Sources
+
+- [[UESP - Lore - Planemeld]]
+- [[UESP - Lore - Dark Anchors]]

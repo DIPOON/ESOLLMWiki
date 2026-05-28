@@ -11,12 +11,14 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 
 - [[UESP - Lore - Planemeld]] - UESP community-reference source note for the Planemeld.
 - [[UESP - Lore - Soulburst]] - UESP community-reference source note for the Soulburst.
+- [[UESP - Lore - Dark Anchors]] - UESP community-reference source note for Dark Anchors.
 
 ## People
 
 - [[Akatosh]] - Divine figure linked to Dragonfires, dragon blood, and the Amulet of Kings ritual.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Mannimarco]] - Necromancer whose corrupted ritual enables the Soulburst.
+- [[Molag Kena]] - Xivkyn figure tied to White-Gold Tower and the Planemeld Obverse.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
 - [[The Vestige]] - ESO protagonist figure central to stopping the Planemeld.
 - [[Varen Aquilarios]] - Emperor whose corrupted coronation ritual becomes the Soulburst.
@@ -40,6 +42,8 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 ## Events
 
 - [[Soulburst]] - Precursor event that weakens Nirn's barriers and enables the Planemeld.
+- [[God of Schemes]] - ESO main quest conclusion tied to Molag Bal's defeat.
+- [[Oblivion Crisis]] - Broader TES comparison point for the Planemeld.
 - [[The Planemeld]] - Molag Bal's attempt to merge Nirn or Tamriel with Coldharbour.
 - [[Three Banners War]] - Alliance war that forms the political backdrop to the Planemeld.
 
