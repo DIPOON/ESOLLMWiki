@@ -82,3 +82,11 @@ Append-only record of ingests, queries, lint passes, and structural maintenance.
 - Updated [[Dragonfires]], [[Dragonborn]], [[White-Gold Tower]], [[Soul Gems]], [[Soulburst]], [[Red Diamond Guardians]], [[God of Schemes]], [[The Vestige]], [[Akatosh]], [[Abnur Tharn]], [[Sai Sahan]], [[Lyris Titanborn]], [[Mannimarco]], and [[Molag Bal]].
 - Created initial stubs for [[Chim-el Adabal]], [[Liminal Barriers]], [[Temple of the One]], [[Towers]], [[Aedra]], [[Alessia]], [[Aurbis]], [[Martin Septim]], [[Mehrunes Dagon]], [[Tiber Septim]], and [[Tamriel]].
 - Left `raw/Online/Amulet of Kings.md` for a later game-specific ingest.
+
+## [2026-05-29] ingest | UESP Lore:Dragonfires
+
+- Ingested `raw/Lore/Dragonfires.md`.
+- Expanded [[Dragonfires]] from stub to partial concept page, separating ESO Second Era mechanics from Third Era broader context.
+- Updated [[Liminal Barriers]], [[Temple of the One]], [[Akatosh]], [[The Vestige]], [[Molag Bal]], [[Molag Kena]], [[Tiber Septim]], [[Martin Septim]], [[Mehrunes Dagon]], [[Oblivion Crisis]], and [[The Planemeld]].
+- Created initial stubs for [[Sublime Brazier]], [[Dragonfire Cathedral]], [[Drake of Blades]], and [[Malivus]].
+- Left `raw/Online/The Sublime Brazier.md` and direct Drake of Blades dialogue sources for later dedicated ingests.

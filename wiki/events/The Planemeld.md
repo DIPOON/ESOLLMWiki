@@ -20,6 +20,8 @@ related:
   - [[Three Banners War]]
   - [[Amulet of Kings]]
   - [[White-Gold Tower]]
+  - [[Dragonfires]]
+  - [[Liminal Barriers]]
 status: partial
 source_priority: eso-first
 last_updated: 2026-05-29
@@ -37,7 +39,7 @@ The Planemeld는 [[Molag Bal]]이 [[Coldharbour]]와 Nirn을 결합하려 한 Se
 
 Planemeld의 전사는 [[Varen Aquilarios]]의 반란과 [[Five Companions]]의 결성으로 이어진다. Varen은 Ruby Throne에 오른 뒤 Dragonfires를 밝히고 자신의 황권을 정당화하려 했지만, Dragonborn이 아니었다. [[Mannimarco]]는 [[Amulet of Kings]]를 이용한 변형 의식으로 Akatosh의 축복을 얻을 수 있다고 설득했고, Five Companions는 Amulet을 찾기 위한 원정에 나섰다.
 
-의식은 Imperial City의 Temple of the One에서 진행되었으나, Mannimarco가 Molag Bal의 대리인으로서 의식을 조작하면서 [[Soulburst]]가 발생했다. 이 사건은 Dragonfires를 되살리는 대신 Nirn과 다른 realm 사이의 장벽을 약화시키고, Molag Bal이 Planemeld를 시작할 수 있는 조건을 만들었다.
+의식은 Imperial City의 Temple of the One에서 진행되었으나, Mannimarco가 Molag Bal의 대리인으로서 의식을 조작하면서 [[Soulburst]]가 발생했다. 이 사건은 [[Dragonfires]]를 되살리는 대신 Nirn과 다른 realm 사이의 [[Liminal Barriers]]를 약화시키고, Molag Bal이 Planemeld를 시작할 수 있는 조건을 만들었다.
 
 Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel 곳곳에 내려와 Nirn의 일부를 Coldharbour로 끌어당기고, Daedra가 Nirn으로 침입할 통로를 열었다. UESP 정리는 이 장치들이 Coldharbour의 [[The Great Shackle]] 및 [[Planar Vortex]]와 연결되어 Planemeld를 완성하려 했다고 설명한다.
 
@@ -84,3 +86,4 @@ Planemeld의 핵심 수단은 [[Dark Anchors]]였다. 이 장치들은 Tamriel �
 - [[UESP - Lore - Planemeld]]
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Dark Anchors]]
+- [[UESP - Lore - Dragonfires]]

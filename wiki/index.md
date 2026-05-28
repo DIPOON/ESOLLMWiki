@@ -12,6 +12,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[UESP - Lore - Planemeld]] - UESP community-reference source note for the Planemeld.
 - [[UESP - Lore - Amulet of Kings]] - UESP community-reference source note for the Amulet of Kings.
 - [[UESP - Lore - Soulburst]] - UESP community-reference source note for the Soulburst.
+- [[UESP - Lore - Dragonfires]] - UESP community-reference source note for Dragonfires.
 - [[UESP - Lore - Dark Anchors]] - UESP community-reference source note for Dark Anchors.
 - [[UESP - Lore - Molag Bal]] - UESP community-reference source note for Molag Bal.
 - [[UESP - Lore - Mannimarco]] - UESP community-reference source note for Mannimarco.
@@ -26,12 +27,14 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Arkay]] - Divine figure opposed to Molag Bal's necromancy and misuse of souls.
 - [[Boethiah]] - Daedric Prince whose traditions often oppose Molag Bal.
 - [[Clivia Tharn]] - Abnur Tharn's daughter, declared Empress Regent after the Soulburst.
+- [[Drake of Blades]] - ESO figure tied to defense of the Sublime Brazier and Dragonfire Cathedral.
 - [[Lamae Bal]] - Vampire-origin figure tied to Molag Bal.
 - [[Lyris Titanborn]] - Five Companions member and Varen Aquilarios's personal bodyguard.
 - [[Meridia]] - Daedric Prince who intervenes against Molag Bal during the Planemeld.
 - [[Martin Septim]] - Third Era figure tied to the final fate of the Amulet of Kings.
 - [[Mehrunes Dagon]] - Daedric Prince defeated in the broader TES Amulet of Kings context.
 - [[Mannimarco]] - Necromancer whose corrupted ritual enables the Soulburst.
+- [[Malivus]] - Xivkyn General sent to destroy the Sublime Brazier.
 - [[Molag Kena]] - Xivkyn figure tied to White-Gold Tower and the Planemeld Obverse.
 - [[Molag Bal]] - Daedric Prince behind the Planemeld.
 - [[Sai Sahan]] - Five Companions member who hides the Amulet of Kings at Sancre Tor.
@@ -51,6 +54,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Cyrodiil]] - Imperial province and political setting for Varen Aquilarios's rule.
 - [[Artaeum]] - Psijic Order island tied to Mannimarco and Vanus Galerion.
 - [[Castle of the Worm]] - Worm Cult stronghold in Coldharbour.
+- [[Dragonfire Cathedral]] - Sacred site housing the Sublime Brazier beneath the Imperial City.
 - [[Sancre Tor]] - Main quest location tied to Mannimarco and the Amulet of Kings.
 - [[Tamriel]] - Main continental setting affected by the Soulburst and Planemeld.
 - [[Temple of the One]] - Imperial City ritual site tied to the Amulet of Kings and Dragonfires.
@@ -108,6 +112,7 @@ This file is the content-oriented catalog for the ESO LLM Wiki. Update it whenev
 - [[Shattered Void]] - Distorted space formed when objects are pulled by a Dark Anchor.
 - [[Soul Gems]] - Magical objects tied to soul trapping and Molag Bal's soul collection.
 - [[Soul Shriven]] - Coldharbour-related beings noted as ineffective Planemeld power sources in this source.
+- [[Sublime Brazier]] - Sacred cauldron tied to lighting the Dragonfires.
 - [[The Great Shackle]] - Coldharbour device linked to Dark Anchors and the Planemeld.
 - [[Towers]] - Broader TES cosmology concept connected to White-Gold Tower and the Amulet.
 - [[Tyranite Calx]] - Interstitial alloy used in Dark Anchor construction.

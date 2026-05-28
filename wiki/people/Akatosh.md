@@ -26,7 +26,10 @@ Akatosh는 [[Dragonfires]]와 [[Amulet of Kings]] ritual의 정당성 문제에 
 
 UESP `Lore:Amulet of Kings` ingest는 Akatosh를 [[Alessia]] covenant, [[Chim-el Adabal]], [[Dragonborn]] emperors, [[Liminal Barriers]]의 배후 divine power로 연결한다.
 
+UESP `Lore:Dragonfires` ingest는 Dragonfires를 Akatosh의 blood에서 비롯된 mystical fires로 정리하며, Father Egnatius의 ritual 이후 [[Drake of Blades]]가 Akatosh의 power로 [[Dragonfire Cathedral]]의 guardian이 되었다고 덧붙인다.
+
 ## Sources
 
 - [[UESP - Lore - Soulburst]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Dragonfires]]

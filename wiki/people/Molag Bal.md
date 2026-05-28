@@ -44,6 +44,8 @@ Molag Bal의 ESO 서사는 [[The Planemeld]]와 분리하기 어렵다. 그는 [
 
 UESP `Lore:Amulet of Kings` ingest는 Mannimarco가 [[Amulet of Kings]]로 Molag Bal의 animus를 imprison하고 자신이 Daedric Prince가 되려 했으며, 이후 [[God of Schemes]]에서 [[The Vestige]]가 Amulet ritual로 받은 Akatosh의 힘을 통해 Molag Bal을 격퇴했다고 정리한다.
 
+UESP `Lore:Dragonfires` ingest는 Molag Bal이 Dragonfires가 다시 켜지는 것을 막기 위해 [[Malivus]]를 보내 [[Sublime Brazier]]를 파괴하려 했다고 덧붙인다.
+
 UESP `Lore:Molag Bal`은 Molag Bal이 soul gems, mortal souls, necromancy, torture, enslavement에 집착하는 존재로 정리한다. 그는 mortals와 Daedra 모두에게 절대 복종을 요구하며, 실패나 약함을 처벌하는 Coldharbour의 군사적/관료적 질서를 유지한다.
 
 ## Coldharbour
@@ -72,3 +74,4 @@ Molag Bal과 연결된 artifacts에는 [[Mace of Molag Bal]], Mortuum Vivicus, H
 - [[UESP - Lore - Dark Anchors]]
 - [[UESP - Lore - Molag Bal]]
 - [[UESP - Lore - Amulet of Kings]]
+- [[UESP - Lore - Dragonfires]]
